@@ -1,0 +1,3001 @@
+seed,policy,time_slot,transmissions
+17,Best fixed (validation),0,1
+17,Best fixed (validation),1,0
+17,Best fixed (validation),2,1
+17,Best fixed (validation),3,0
+17,Best fixed (validation),4,0
+17,Best fixed (validation),5,0
+17,Best fixed (validation),6,1
+17,Best fixed (validation),7,0
+17,Best fixed (validation),8,2
+17,Best fixed (validation),9,2
+17,Best fixed (validation),10,1
+17,Best fixed (validation),11,1
+17,Best fixed (validation),12,0
+17,Best fixed (validation),13,0
+17,Best fixed (validation),14,0
+17,Best fixed (validation),15,2
+17,Best fixed (validation),16,0
+17,Best fixed (validation),17,0
+17,Best fixed (validation),18,0
+17,Best fixed (validation),19,3
+17,Best fixed (validation),20,0
+17,Best fixed (validation),21,0
+17,Best fixed (validation),22,0
+17,Best fixed (validation),23,1
+17,Best fixed (validation),24,1
+17,Best fixed (validation),25,1
+17,Best fixed (validation),26,3
+17,Best fixed (validation),27,2
+17,Best fixed (validation),28,0
+17,Best fixed (validation),29,1
+17,Best fixed (validation),30,0
+17,Best fixed (validation),31,2
+17,Best fixed (validation),32,2
+17,Best fixed (validation),33,0
+17,Best fixed (validation),34,1
+17,Best fixed (validation),35,1
+17,Best fixed (validation),36,1
+17,Best fixed (validation),37,2
+17,Best fixed (validation),38,0
+17,Best fixed (validation),39,0
+17,Best fixed (validation),40,1
+17,Best fixed (validation),41,2
+17,Best fixed (validation),42,1
+17,Best fixed (validation),43,2
+17,Best fixed (validation),44,1
+17,Best fixed (validation),45,0
+17,Best fixed (validation),46,0
+17,Best fixed (validation),47,1
+17,Best fixed (validation),48,1
+17,Best fixed (validation),49,1
+17,DNN,0,1
+17,DNN,1,1
+17,DNN,2,1
+17,DNN,3,0
+17,DNN,4,1
+17,DNN,5,0
+17,DNN,6,1
+17,DNN,7,0
+17,DNN,8,2
+17,DNN,9,1
+17,DNN,10,1
+17,DNN,11,1
+17,DNN,12,1
+17,DNN,13,1
+17,DNN,14,0
+17,DNN,15,2
+17,DNN,16,0
+17,DNN,17,0
+17,DNN,18,0
+17,DNN,19,2
+17,DNN,20,0
+17,DNN,21,1
+17,DNN,22,0
+17,DNN,23,1
+17,DNN,24,1
+17,DNN,25,2
+17,DNN,26,3
+17,DNN,27,2
+17,DNN,28,0
+17,DNN,29,2
+17,DNN,30,0
+17,DNN,31,2
+17,DNN,32,3
+17,DNN,33,0
+17,DNN,34,2
+17,DNN,35,1
+17,DNN,36,1
+17,DNN,37,2
+17,DNN,38,0
+17,DNN,39,0
+17,DNN,40,2
+17,DNN,41,2
+17,DNN,42,1
+17,DNN,43,2
+17,DNN,44,1
+17,DNN,45,0
+17,DNN,46,0
+17,DNN,47,1
+17,DNN,48,2
+17,DNN,49,0
+17,DNN + GNN,0,2
+17,DNN + GNN,1,1
+17,DNN + GNN,2,1
+17,DNN + GNN,3,0
+17,DNN + GNN,4,1
+17,DNN + GNN,5,0
+17,DNN + GNN,6,1
+17,DNN + GNN,7,0
+17,DNN + GNN,8,3
+17,DNN + GNN,9,0
+17,DNN + GNN,10,1
+17,DNN + GNN,11,0
+17,DNN + GNN,12,1
+17,DNN + GNN,13,1
+17,DNN + GNN,14,0
+17,DNN + GNN,15,2
+17,DNN + GNN,16,0
+17,DNN + GNN,17,0
+17,DNN + GNN,18,0
+17,DNN + GNN,19,2
+17,DNN + GNN,20,0
+17,DNN + GNN,21,1
+17,DNN + GNN,22,0
+17,DNN + GNN,23,1
+17,DNN + GNN,24,1
+17,DNN + GNN,25,2
+17,DNN + GNN,26,3
+17,DNN + GNN,27,2
+17,DNN + GNN,28,0
+17,DNN + GNN,29,2
+17,DNN + GNN,30,0
+17,DNN + GNN,31,2
+17,DNN + GNN,32,3
+17,DNN + GNN,33,0
+17,DNN + GNN,34,2
+17,DNN + GNN,35,1
+17,DNN + GNN,36,1
+17,DNN + GNN,37,1
+17,DNN + GNN,38,0
+17,DNN + GNN,39,0
+17,DNN + GNN,40,2
+17,DNN + GNN,41,2
+17,DNN + GNN,42,1
+17,DNN + GNN,43,2
+17,DNN + GNN,44,1
+17,DNN + GNN,45,0
+17,DNN + GNN,46,0
+17,DNN + GNN,47,0
+17,DNN + GNN,48,2
+17,DNN + GNN,49,0
+17,Best fixed (validation),50,0
+17,Best fixed (validation),51,2
+17,Best fixed (validation),52,0
+17,Best fixed (validation),53,0
+17,Best fixed (validation),54,0
+17,Best fixed (validation),55,0
+17,Best fixed (validation),56,1
+17,Best fixed (validation),57,1
+17,Best fixed (validation),58,2
+17,Best fixed (validation),59,1
+17,Best fixed (validation),60,1
+17,Best fixed (validation),61,1
+17,Best fixed (validation),62,3
+17,Best fixed (validation),63,1
+17,Best fixed (validation),64,0
+17,Best fixed (validation),65,1
+17,Best fixed (validation),66,0
+17,Best fixed (validation),67,0
+17,Best fixed (validation),68,2
+17,Best fixed (validation),69,2
+17,Best fixed (validation),70,0
+17,Best fixed (validation),71,0
+17,Best fixed (validation),72,2
+17,Best fixed (validation),73,0
+17,Best fixed (validation),74,1
+17,Best fixed (validation),75,1
+17,Best fixed (validation),76,0
+17,Best fixed (validation),77,2
+17,Best fixed (validation),78,1
+17,Best fixed (validation),79,1
+17,Best fixed (validation),80,1
+17,Best fixed (validation),81,2
+17,Best fixed (validation),82,1
+17,Best fixed (validation),83,0
+17,Best fixed (validation),84,1
+17,Best fixed (validation),85,1
+17,Best fixed (validation),86,0
+17,Best fixed (validation),87,0
+17,Best fixed (validation),88,1
+17,Best fixed (validation),89,0
+17,Best fixed (validation),90,1
+17,Best fixed (validation),91,1
+17,Best fixed (validation),92,0
+17,Best fixed (validation),93,2
+17,Best fixed (validation),94,0
+17,Best fixed (validation),95,1
+17,Best fixed (validation),96,1
+17,Best fixed (validation),97,0
+17,Best fixed (validation),98,0
+17,Best fixed (validation),99,1
+17,DNN,50,1
+17,DNN,51,1
+17,DNN,52,0
+17,DNN,53,0
+17,DNN,54,0
+17,DNN,55,0
+17,DNN,56,1
+17,DNN,57,1
+17,DNN,58,0
+17,DNN,59,1
+17,DNN,60,2
+17,DNN,61,1
+17,DNN,62,2
+17,DNN,63,2
+17,DNN,64,0
+17,DNN,65,1
+17,DNN,66,0
+17,DNN,67,0
+17,DNN,68,2
+17,DNN,69,2
+17,DNN,70,0
+17,DNN,71,0
+17,DNN,72,1
+17,DNN,73,0
+17,DNN,74,1
+17,DNN,75,1
+17,DNN,76,1
+17,DNN,77,2
+17,DNN,78,1
+17,DNN,79,1
+17,DNN,80,1
+17,DNN,81,2
+17,DNN,82,1
+17,DNN,83,0
+17,DNN,84,1
+17,DNN,85,1
+17,DNN,86,0
+17,DNN,87,0
+17,DNN,88,1
+17,DNN,89,0
+17,DNN,90,1
+17,DNN,91,1
+17,DNN,92,0
+17,DNN,93,1
+17,DNN,94,0
+17,DNN,95,1
+17,DNN,96,2
+17,DNN,97,0
+17,DNN,98,0
+17,DNN,99,1
+17,DNN + GNN,50,1
+17,DNN + GNN,51,1
+17,DNN + GNN,52,0
+17,DNN + GNN,53,0
+17,DNN + GNN,54,0
+17,DNN + GNN,55,0
+17,DNN + GNN,56,1
+17,DNN + GNN,57,1
+17,DNN + GNN,58,0
+17,DNN + GNN,59,1
+17,DNN + GNN,60,2
+17,DNN + GNN,61,1
+17,DNN + GNN,62,2
+17,DNN + GNN,63,2
+17,DNN + GNN,64,0
+17,DNN + GNN,65,1
+17,DNN + GNN,66,0
+17,DNN + GNN,67,0
+17,DNN + GNN,68,2
+17,DNN + GNN,69,2
+17,DNN + GNN,70,0
+17,DNN + GNN,71,0
+17,DNN + GNN,72,1
+17,DNN + GNN,73,0
+17,DNN + GNN,74,1
+17,DNN + GNN,75,1
+17,DNN + GNN,76,1
+17,DNN + GNN,77,2
+17,DNN + GNN,78,1
+17,DNN + GNN,79,1
+17,DNN + GNN,80,1
+17,DNN + GNN,81,2
+17,DNN + GNN,82,1
+17,DNN + GNN,83,0
+17,DNN + GNN,84,1
+17,DNN + GNN,85,1
+17,DNN + GNN,86,0
+17,DNN + GNN,87,0
+17,DNN + GNN,88,1
+17,DNN + GNN,89,0
+17,DNN + GNN,90,1
+17,DNN + GNN,91,1
+17,DNN + GNN,92,0
+17,DNN + GNN,93,1
+17,DNN + GNN,94,1
+17,DNN + GNN,95,1
+17,DNN + GNN,96,2
+17,DNN + GNN,97,0
+17,DNN + GNN,98,0
+17,DNN + GNN,99,1
+17,Best fixed (validation),100,0
+17,Best fixed (validation),101,1
+17,Best fixed (validation),102,1
+17,Best fixed (validation),103,2
+17,Best fixed (validation),104,1
+17,Best fixed (validation),105,0
+17,Best fixed (validation),106,0
+17,Best fixed (validation),107,3
+17,Best fixed (validation),108,1
+17,Best fixed (validation),109,1
+17,Best fixed (validation),110,2
+17,Best fixed (validation),111,0
+17,Best fixed (validation),112,3
+17,Best fixed (validation),113,0
+17,Best fixed (validation),114,1
+17,Best fixed (validation),115,1
+17,Best fixed (validation),116,2
+17,Best fixed (validation),117,2
+17,Best fixed (validation),118,0
+17,Best fixed (validation),119,1
+17,Best fixed (validation),120,1
+17,Best fixed (validation),121,1
+17,Best fixed (validation),122,2
+17,Best fixed (validation),123,1
+17,Best fixed (validation),124,1
+17,Best fixed (validation),125,1
+17,Best fixed (validation),126,2
+17,Best fixed (validation),127,5
+17,Best fixed (validation),128,1
+17,Best fixed (validation),129,2
+17,Best fixed (validation),130,1
+17,Best fixed (validation),131,1
+17,Best fixed (validation),132,1
+17,Best fixed (validation),133,1
+17,Best fixed (validation),134,0
+17,Best fixed (validation),135,2
+17,Best fixed (validation),136,1
+17,Best fixed (validation),137,2
+17,Best fixed (validation),138,4
+17,Best fixed (validation),139,1
+17,Best fixed (validation),140,2
+17,Best fixed (validation),141,3
+17,Best fixed (validation),142,3
+17,Best fixed (validation),143,0
+17,Best fixed (validation),144,3
+17,Best fixed (validation),145,0
+17,Best fixed (validation),146,2
+17,Best fixed (validation),147,1
+17,Best fixed (validation),148,0
+17,Best fixed (validation),149,1
+17,DNN,100,0
+17,DNN,101,1
+17,DNN,102,1
+17,DNN,103,2
+17,DNN,104,1
+17,DNN,105,0
+17,DNN,106,0
+17,DNN,107,2
+17,DNN,108,0
+17,DNN,109,1
+17,DNN,110,2
+17,DNN,111,0
+17,DNN,112,3
+17,DNN,113,0
+17,DNN,114,1
+17,DNN,115,1
+17,DNN,116,1
+17,DNN,117,2
+17,DNN,118,0
+17,DNN,119,2
+17,DNN,120,1
+17,DNN,121,2
+17,DNN,122,2
+17,DNN,123,0
+17,DNN,124,1
+17,DNN,125,1
+17,DNN,126,3
+17,DNN,127,4
+17,DNN,128,1
+17,DNN,129,2
+17,DNN,130,1
+17,DNN,131,2
+17,DNN,132,1
+17,DNN,133,1
+17,DNN,134,0
+17,DNN,135,1
+17,DNN,136,1
+17,DNN,137,2
+17,DNN,138,4
+17,DNN,139,1
+17,DNN,140,2
+17,DNN,141,3
+17,DNN,142,4
+17,DNN,143,0
+17,DNN,144,3
+17,DNN,145,0
+17,DNN,146,2
+17,DNN,147,1
+17,DNN,148,0
+17,DNN,149,1
+17,DNN + GNN,100,1
+17,DNN + GNN,101,1
+17,DNN + GNN,102,1
+17,DNN + GNN,103,2
+17,DNN + GNN,104,1
+17,DNN + GNN,105,0
+17,DNN + GNN,106,0
+17,DNN + GNN,107,2
+17,DNN + GNN,108,0
+17,DNN + GNN,109,0
+17,DNN + GNN,110,3
+17,DNN + GNN,111,0
+17,DNN + GNN,112,3
+17,DNN + GNN,113,0
+17,DNN + GNN,114,1
+17,DNN + GNN,115,1
+17,DNN + GNN,116,1
+17,DNN + GNN,117,2
+17,DNN + GNN,118,0
+17,DNN + GNN,119,2
+17,DNN + GNN,120,1
+17,DNN + GNN,121,2
+17,DNN + GNN,122,2
+17,DNN + GNN,123,0
+17,DNN + GNN,124,2
+17,DNN + GNN,125,1
+17,DNN + GNN,126,3
+17,DNN + GNN,127,4
+17,DNN + GNN,128,1
+17,DNN + GNN,129,2
+17,DNN + GNN,130,1
+17,DNN + GNN,131,2
+17,DNN + GNN,132,1
+17,DNN + GNN,133,1
+17,DNN + GNN,134,0
+17,DNN + GNN,135,1
+17,DNN + GNN,136,1
+17,DNN + GNN,137,2
+17,DNN + GNN,138,3
+17,DNN + GNN,139,1
+17,DNN + GNN,140,1
+17,DNN + GNN,141,3
+17,DNN + GNN,142,4
+17,DNN + GNN,143,0
+17,DNN + GNN,144,3
+17,DNN + GNN,145,0
+17,DNN + GNN,146,2
+17,DNN + GNN,147,1
+17,DNN + GNN,148,0
+17,DNN + GNN,149,1
+17,Best fixed (validation),150,0
+17,Best fixed (validation),151,0
+17,Best fixed (validation),152,1
+17,Best fixed (validation),153,0
+17,Best fixed (validation),154,0
+17,Best fixed (validation),155,2
+17,Best fixed (validation),156,2
+17,Best fixed (validation),157,1
+17,Best fixed (validation),158,3
+17,Best fixed (validation),159,1
+17,Best fixed (validation),160,2
+17,Best fixed (validation),161,2
+17,Best fixed (validation),162,1
+17,Best fixed (validation),163,0
+17,Best fixed (validation),164,4
+17,Best fixed (validation),165,1
+17,Best fixed (validation),166,1
+17,Best fixed (validation),167,1
+17,Best fixed (validation),168,3
+17,Best fixed (validation),169,0
+17,Best fixed (validation),170,0
+17,Best fixed (validation),171,1
+17,Best fixed (validation),172,3
+17,Best fixed (validation),173,1
+17,Best fixed (validation),174,1
+17,Best fixed (validation),175,1
+17,Best fixed (validation),176,0
+17,Best fixed (validation),177,1
+17,Best fixed (validation),178,2
+17,Best fixed (validation),179,0
+17,Best fixed (validation),180,1
+17,Best fixed (validation),181,2
+17,Best fixed (validation),182,2
+17,Best fixed (validation),183,0
+17,Best fixed (validation),184,1
+17,Best fixed (validation),185,1
+17,Best fixed (validation),186,2
+17,Best fixed (validation),187,1
+17,Best fixed (validation),188,0
+17,Best fixed (validation),189,0
+17,Best fixed (validation),190,0
+17,Best fixed (validation),191,1
+17,Best fixed (validation),192,2
+17,Best fixed (validation),193,1
+17,Best fixed (validation),194,2
+17,Best fixed (validation),195,2
+17,Best fixed (validation),196,1
+17,Best fixed (validation),197,3
+17,Best fixed (validation),198,0
+17,Best fixed (validation),199,1
+17,DNN,150,1
+17,DNN,151,0
+17,DNN,152,1
+17,DNN,153,0
+17,DNN,154,0
+17,DNN,155,2
+17,DNN,156,2
+17,DNN,157,2
+17,DNN,158,4
+17,DNN,159,1
+17,DNN,160,1
+17,DNN,161,3
+17,DNN,162,1
+17,DNN,163,0
+17,DNN,164,3
+17,DNN,165,1
+17,DNN,166,2
+17,DNN,167,1
+17,DNN,168,3
+17,DNN,169,0
+17,DNN,170,0
+17,DNN,171,1
+17,DNN,172,3
+17,DNN,173,1
+17,DNN,174,1
+17,DNN,175,1
+17,DNN,176,0
+17,DNN,177,0
+17,DNN,178,2
+17,DNN,179,1
+17,DNN,180,1
+17,DNN,181,2
+17,DNN,182,2
+17,DNN,183,0
+17,DNN,184,2
+17,DNN,185,2
+17,DNN,186,2
+17,DNN,187,1
+17,DNN,188,0
+17,DNN,189,0
+17,DNN,190,0
+17,DNN,191,1
+17,DNN,192,2
+17,DNN,193,1
+17,DNN,194,2
+17,DNN,195,3
+17,DNN,196,1
+17,DNN,197,3
+17,DNN,198,1
+17,DNN,199,1
+17,DNN + GNN,150,1
+17,DNN + GNN,151,0
+17,DNN + GNN,152,1
+17,DNN + GNN,153,0
+17,DNN + GNN,154,0
+17,DNN + GNN,155,2
+17,DNN + GNN,156,2
+17,DNN + GNN,157,2
+17,DNN + GNN,158,3
+17,DNN + GNN,159,1
+17,DNN + GNN,160,1
+17,DNN + GNN,161,3
+17,DNN + GNN,162,1
+17,DNN + GNN,163,0
+17,DNN + GNN,164,3
+17,DNN + GNN,165,1
+17,DNN + GNN,166,2
+17,DNN + GNN,167,0
+17,DNN + GNN,168,3
+17,DNN + GNN,169,0
+17,DNN + GNN,170,0
+17,DNN + GNN,171,1
+17,DNN + GNN,172,3
+17,DNN + GNN,173,1
+17,DNN + GNN,174,2
+17,DNN + GNN,175,1
+17,DNN + GNN,176,0
+17,DNN + GNN,177,0
+17,DNN + GNN,178,2
+17,DNN + GNN,179,1
+17,DNN + GNN,180,1
+17,DNN + GNN,181,2
+17,DNN + GNN,182,2
+17,DNN + GNN,183,0
+17,DNN + GNN,184,2
+17,DNN + GNN,185,1
+17,DNN + GNN,186,2
+17,DNN + GNN,187,1
+17,DNN + GNN,188,0
+17,DNN + GNN,189,0
+17,DNN + GNN,190,0
+17,DNN + GNN,191,1
+17,DNN + GNN,192,2
+17,DNN + GNN,193,1
+17,DNN + GNN,194,2
+17,DNN + GNN,195,3
+17,DNN + GNN,196,2
+17,DNN + GNN,197,3
+17,DNN + GNN,198,1
+17,DNN + GNN,199,1
+17,Best fixed (validation),200,3
+17,Best fixed (validation),201,3
+17,Best fixed (validation),202,2
+17,Best fixed (validation),203,1
+17,Best fixed (validation),204,1
+17,Best fixed (validation),205,6
+17,Best fixed (validation),206,2
+17,Best fixed (validation),207,3
+17,Best fixed (validation),208,2
+17,Best fixed (validation),209,3
+17,Best fixed (validation),210,3
+17,Best fixed (validation),211,3
+17,Best fixed (validation),212,3
+17,Best fixed (validation),213,1
+17,Best fixed (validation),214,2
+17,Best fixed (validation),215,1
+17,Best fixed (validation),216,2
+17,Best fixed (validation),217,3
+17,Best fixed (validation),218,1
+17,Best fixed (validation),219,1
+17,Best fixed (validation),220,2
+17,Best fixed (validation),221,1
+17,Best fixed (validation),222,2
+17,Best fixed (validation),223,1
+17,Best fixed (validation),224,3
+17,Best fixed (validation),225,1
+17,Best fixed (validation),226,2
+17,Best fixed (validation),227,3
+17,Best fixed (validation),228,5
+17,Best fixed (validation),229,1
+17,Best fixed (validation),230,5
+17,Best fixed (validation),231,3
+17,Best fixed (validation),232,0
+17,Best fixed (validation),233,2
+17,Best fixed (validation),234,4
+17,Best fixed (validation),235,3
+17,Best fixed (validation),236,3
+17,Best fixed (validation),237,1
+17,Best fixed (validation),238,4
+17,Best fixed (validation),239,6
+17,Best fixed (validation),240,0
+17,Best fixed (validation),241,3
+17,Best fixed (validation),242,1
+17,Best fixed (validation),243,5
+17,Best fixed (validation),244,4
+17,Best fixed (validation),245,3
+17,Best fixed (validation),246,2
+17,Best fixed (validation),247,2
+17,Best fixed (validation),248,0
+17,Best fixed (validation),249,0
+17,DNN,200,2
+17,DNN,201,3
+17,DNN,202,4
+17,DNN,203,3
+17,DNN,204,1
+17,DNN,205,6
+17,DNN,206,3
+17,DNN,207,4
+17,DNN,208,3
+17,DNN,209,4
+17,DNN,210,2
+17,DNN,211,3
+17,DNN,212,4
+17,DNN,213,2
+17,DNN,214,1
+17,DNN,215,2
+17,DNN,216,2
+17,DNN,217,3
+17,DNN,218,1
+17,DNN,219,1
+17,DNN,220,2
+17,DNN,221,1
+17,DNN,222,2
+17,DNN,223,2
+17,DNN,224,4
+17,DNN,225,2
+17,DNN,226,2
+17,DNN,227,3
+17,DNN,228,4
+17,DNN,229,4
+17,DNN,230,2
+17,DNN,231,3
+17,DNN,232,1
+17,DNN,233,2
+17,DNN,234,3
+17,DNN,235,2
+17,DNN,236,4
+17,DNN,237,0
+17,DNN,238,4
+17,DNN,239,5
+17,DNN,240,2
+17,DNN,241,4
+17,DNN,242,1
+17,DNN,243,6
+17,DNN,244,4
+17,DNN,245,3
+17,DNN,246,2
+17,DNN,247,2
+17,DNN,248,1
+17,DNN,249,0
+17,DNN + GNN,200,2
+17,DNN + GNN,201,3
+17,DNN + GNN,202,4
+17,DNN + GNN,203,3
+17,DNN + GNN,204,2
+17,DNN + GNN,205,5
+17,DNN + GNN,206,3
+17,DNN + GNN,207,5
+17,DNN + GNN,208,3
+17,DNN + GNN,209,4
+17,DNN + GNN,210,2
+17,DNN + GNN,211,3
+17,DNN + GNN,212,4
+17,DNN + GNN,213,2
+17,DNN + GNN,214,1
+17,DNN + GNN,215,2
+17,DNN + GNN,216,2
+17,DNN + GNN,217,3
+17,DNN + GNN,218,1
+17,DNN + GNN,219,2
+17,DNN + GNN,220,3
+17,DNN + GNN,221,1
+17,DNN + GNN,222,3
+17,DNN + GNN,223,2
+17,DNN + GNN,224,3
+17,DNN + GNN,225,2
+17,DNN + GNN,226,2
+17,DNN + GNN,227,3
+17,DNN + GNN,228,4
+17,DNN + GNN,229,4
+17,DNN + GNN,230,2
+17,DNN + GNN,231,3
+17,DNN + GNN,232,1
+17,DNN + GNN,233,2
+17,DNN + GNN,234,3
+17,DNN + GNN,235,2
+17,DNN + GNN,236,4
+17,DNN + GNN,237,0
+17,DNN + GNN,238,3
+17,DNN + GNN,239,5
+17,DNN + GNN,240,2
+17,DNN + GNN,241,4
+17,DNN + GNN,242,1
+17,DNN + GNN,243,6
+17,DNN + GNN,244,4
+17,DNN + GNN,245,4
+17,DNN + GNN,246,2
+17,DNN + GNN,247,2
+17,DNN + GNN,248,1
+17,DNN + GNN,249,0
+17,Best fixed (validation),250,2
+17,Best fixed (validation),251,5
+17,Best fixed (validation),252,1
+17,Best fixed (validation),253,3
+17,Best fixed (validation),254,2
+17,Best fixed (validation),255,3
+17,Best fixed (validation),256,2
+17,Best fixed (validation),257,2
+17,Best fixed (validation),258,2
+17,Best fixed (validation),259,3
+17,Best fixed (validation),260,3
+17,Best fixed (validation),261,3
+17,Best fixed (validation),262,0
+17,Best fixed (validation),263,1
+17,Best fixed (validation),264,3
+17,Best fixed (validation),265,1
+17,Best fixed (validation),266,3
+17,Best fixed (validation),267,1
+17,Best fixed (validation),268,2
+17,Best fixed (validation),269,2
+17,Best fixed (validation),270,4
+17,Best fixed (validation),271,1
+17,Best fixed (validation),272,2
+17,Best fixed (validation),273,2
+17,Best fixed (validation),274,1
+17,Best fixed (validation),275,4
+17,Best fixed (validation),276,4
+17,Best fixed (validation),277,4
+17,Best fixed (validation),278,0
+17,Best fixed (validation),279,2
+17,Best fixed (validation),280,2
+17,Best fixed (validation),281,3
+17,Best fixed (validation),282,3
+17,Best fixed (validation),283,1
+17,Best fixed (validation),284,1
+17,Best fixed (validation),285,2
+17,Best fixed (validation),286,4
+17,Best fixed (validation),287,1
+17,Best fixed (validation),288,3
+17,Best fixed (validation),289,3
+17,Best fixed (validation),290,0
+17,Best fixed (validation),291,1
+17,Best fixed (validation),292,2
+17,Best fixed (validation),293,0
+17,Best fixed (validation),294,3
+17,Best fixed (validation),295,4
+17,Best fixed (validation),296,1
+17,Best fixed (validation),297,4
+17,Best fixed (validation),298,3
+17,Best fixed (validation),299,3
+17,DNN,250,2
+17,DNN,251,5
+17,DNN,252,1
+17,DNN,253,3
+17,DNN,254,1
+17,DNN,255,2
+17,DNN,256,3
+17,DNN,257,2
+17,DNN,258,2
+17,DNN,259,3
+17,DNN,260,3
+17,DNN,261,3
+17,DNN,262,0
+17,DNN,263,2
+17,DNN,264,3
+17,DNN,265,1
+17,DNN,266,4
+17,DNN,267,1
+17,DNN,268,2
+17,DNN,269,3
+17,DNN,270,4
+17,DNN,271,1
+17,DNN,272,1
+17,DNN,273,3
+17,DNN,274,1
+17,DNN,275,4
+17,DNN,276,4
+17,DNN,277,3
+17,DNN,278,0
+17,DNN,279,2
+17,DNN,280,1
+17,DNN,281,3
+17,DNN,282,3
+17,DNN,283,1
+17,DNN,284,1
+17,DNN,285,2
+17,DNN,286,4
+17,DNN,287,2
+17,DNN,288,3
+17,DNN,289,4
+17,DNN,290,0
+17,DNN,291,2
+17,DNN,292,2
+17,DNN,293,0
+17,DNN,294,3
+17,DNN,295,4
+17,DNN,296,1
+17,DNN,297,4
+17,DNN,298,3
+17,DNN,299,4
+17,DNN + GNN,250,2
+17,DNN + GNN,251,5
+17,DNN + GNN,252,1
+17,DNN + GNN,253,3
+17,DNN + GNN,254,1
+17,DNN + GNN,255,2
+17,DNN + GNN,256,3
+17,DNN + GNN,257,1
+17,DNN + GNN,258,1
+17,DNN + GNN,259,5
+17,DNN + GNN,260,3
+17,DNN + GNN,261,3
+17,DNN + GNN,262,0
+17,DNN + GNN,263,2
+17,DNN + GNN,264,3
+17,DNN + GNN,265,1
+17,DNN + GNN,266,4
+17,DNN + GNN,267,2
+17,DNN + GNN,268,2
+17,DNN + GNN,269,3
+17,DNN + GNN,270,3
+17,DNN + GNN,271,1
+17,DNN + GNN,272,1
+17,DNN + GNN,273,3
+17,DNN + GNN,274,1
+17,DNN + GNN,275,4
+17,DNN + GNN,276,4
+17,DNN + GNN,277,3
+17,DNN + GNN,278,0
+17,DNN + GNN,279,2
+17,DNN + GNN,280,1
+17,DNN + GNN,281,3
+17,DNN + GNN,282,3
+17,DNN + GNN,283,1
+17,DNN + GNN,284,1
+17,DNN + GNN,285,2
+17,DNN + GNN,286,4
+17,DNN + GNN,287,3
+17,DNN + GNN,288,3
+17,DNN + GNN,289,3
+17,DNN + GNN,290,0
+17,DNN + GNN,291,2
+17,DNN + GNN,292,3
+17,DNN + GNN,293,0
+17,DNN + GNN,294,3
+17,DNN + GNN,295,4
+17,DNN + GNN,296,1
+17,DNN + GNN,297,5
+17,DNN + GNN,298,3
+17,DNN + GNN,299,2
+17,Best fixed (validation),300,5
+17,Best fixed (validation),301,1
+17,Best fixed (validation),302,5
+17,Best fixed (validation),303,1
+17,Best fixed (validation),304,6
+17,Best fixed (validation),305,3
+17,Best fixed (validation),306,6
+17,Best fixed (validation),307,0
+17,Best fixed (validation),308,2
+17,Best fixed (validation),309,3
+17,Best fixed (validation),310,4
+17,Best fixed (validation),311,4
+17,Best fixed (validation),312,3
+17,Best fixed (validation),313,8
+17,Best fixed (validation),314,3
+17,Best fixed (validation),315,6
+17,Best fixed (validation),316,3
+17,Best fixed (validation),317,0
+17,Best fixed (validation),318,2
+17,Best fixed (validation),319,4
+17,Best fixed (validation),320,1
+17,Best fixed (validation),321,2
+17,Best fixed (validation),322,3
+17,Best fixed (validation),323,3
+17,Best fixed (validation),324,1
+17,Best fixed (validation),325,1
+17,Best fixed (validation),326,4
+17,Best fixed (validation),327,6
+17,Best fixed (validation),328,5
+17,Best fixed (validation),329,3
+17,Best fixed (validation),330,3
+17,Best fixed (validation),331,4
+17,Best fixed (validation),332,2
+17,Best fixed (validation),333,4
+17,Best fixed (validation),334,4
+17,Best fixed (validation),335,1
+17,Best fixed (validation),336,5
+17,Best fixed (validation),337,2
+17,Best fixed (validation),338,8
+17,Best fixed (validation),339,3
+17,Best fixed (validation),340,3
+17,Best fixed (validation),341,0
+17,Best fixed (validation),342,2
+17,Best fixed (validation),343,0
+17,Best fixed (validation),344,3
+17,Best fixed (validation),345,1
+17,Best fixed (validation),346,4
+17,Best fixed (validation),347,6
+17,Best fixed (validation),348,4
+17,Best fixed (validation),349,3
+17,DNN,300,5
+17,DNN,301,1
+17,DNN,302,6
+17,DNN,303,2
+17,DNN,304,6
+17,DNN,305,3
+17,DNN,306,6
+17,DNN,307,0
+17,DNN,308,2
+17,DNN,309,0
+17,DNN,310,4
+17,DNN,311,4
+17,DNN,312,3
+17,DNN,313,8
+17,DNN,314,1
+17,DNN,315,6
+17,DNN,316,1
+17,DNN,317,3
+17,DNN,318,2
+17,DNN,319,4
+17,DNN,320,1
+17,DNN,321,2
+17,DNN,322,4
+17,DNN,323,3
+17,DNN,324,1
+17,DNN,325,2
+17,DNN,326,2
+17,DNN,327,7
+17,DNN,328,5
+17,DNN,329,2
+17,DNN,330,2
+17,DNN,331,4
+17,DNN,332,3
+17,DNN,333,5
+17,DNN,334,3
+17,DNN,335,1
+17,DNN,336,7
+17,DNN,337,2
+17,DNN,338,7
+17,DNN,339,3
+17,DNN,340,3
+17,DNN,341,1
+17,DNN,342,2
+17,DNN,343,0
+17,DNN,344,4
+17,DNN,345,1
+17,DNN,346,4
+17,DNN,347,6
+17,DNN,348,4
+17,DNN,349,4
+17,DNN + GNN,300,4
+17,DNN + GNN,301,1
+17,DNN + GNN,302,6
+17,DNN + GNN,303,2
+17,DNN + GNN,304,6
+17,DNN + GNN,305,3
+17,DNN + GNN,306,5
+17,DNN + GNN,307,1
+17,DNN + GNN,308,1
+17,DNN + GNN,309,0
+17,DNN + GNN,310,4
+17,DNN + GNN,311,4
+17,DNN + GNN,312,3
+17,DNN + GNN,313,7
+17,DNN + GNN,314,1
+17,DNN + GNN,315,6
+17,DNN + GNN,316,1
+17,DNN + GNN,317,4
+17,DNN + GNN,318,2
+17,DNN + GNN,319,4
+17,DNN + GNN,320,3
+17,DNN + GNN,321,2
+17,DNN + GNN,322,4
+17,DNN + GNN,323,3
+17,DNN + GNN,324,1
+17,DNN + GNN,325,2
+17,DNN + GNN,326,4
+17,DNN + GNN,327,7
+17,DNN + GNN,328,5
+17,DNN + GNN,329,3
+17,DNN + GNN,330,2
+17,DNN + GNN,331,4
+17,DNN + GNN,332,3
+17,DNN + GNN,333,6
+17,DNN + GNN,334,3
+17,DNN + GNN,335,1
+17,DNN + GNN,336,7
+17,DNN + GNN,337,2
+17,DNN + GNN,338,7
+17,DNN + GNN,339,3
+17,DNN + GNN,340,3
+17,DNN + GNN,341,1
+17,DNN + GNN,342,2
+17,DNN + GNN,343,0
+17,DNN + GNN,344,4
+17,DNN + GNN,345,2
+17,DNN + GNN,346,3
+17,DNN + GNN,347,6
+17,DNN + GNN,348,4
+17,DNN + GNN,349,4
+17,Best fixed (validation),350,0
+17,Best fixed (validation),351,4
+17,Best fixed (validation),352,5
+17,Best fixed (validation),353,6
+17,Best fixed (validation),354,6
+17,Best fixed (validation),355,3
+17,Best fixed (validation),356,4
+17,Best fixed (validation),357,3
+17,Best fixed (validation),358,6
+17,Best fixed (validation),359,1
+17,Best fixed (validation),360,6
+17,Best fixed (validation),361,3
+17,Best fixed (validation),362,5
+17,Best fixed (validation),363,4
+17,Best fixed (validation),364,2
+17,Best fixed (validation),365,4
+17,Best fixed (validation),366,4
+17,Best fixed (validation),367,5
+17,Best fixed (validation),368,5
+17,Best fixed (validation),369,2
+17,Best fixed (validation),370,2
+17,Best fixed (validation),371,4
+17,Best fixed (validation),372,1
+17,Best fixed (validation),373,5
+17,Best fixed (validation),374,6
+17,Best fixed (validation),375,0
+17,Best fixed (validation),376,1
+17,Best fixed (validation),377,7
+17,Best fixed (validation),378,2
+17,Best fixed (validation),379,4
+17,Best fixed (validation),380,3
+17,Best fixed (validation),381,4
+17,Best fixed (validation),382,1
+17,Best fixed (validation),383,4
+17,Best fixed (validation),384,2
+17,Best fixed (validation),385,3
+17,Best fixed (validation),386,6
+17,Best fixed (validation),387,5
+17,Best fixed (validation),388,2
+17,Best fixed (validation),389,8
+17,Best fixed (validation),390,5
+17,Best fixed (validation),391,2
+17,Best fixed (validation),392,2
+17,Best fixed (validation),393,2
+17,Best fixed (validation),394,2
+17,Best fixed (validation),395,5
+17,Best fixed (validation),396,1
+17,Best fixed (validation),397,1
+17,Best fixed (validation),398,4
+17,Best fixed (validation),399,6
+17,DNN,350,0
+17,DNN,351,3
+17,DNN,352,4
+17,DNN,353,5
+17,DNN,354,6
+17,DNN,355,2
+17,DNN,356,3
+17,DNN,357,3
+17,DNN,358,6
+17,DNN,359,1
+17,DNN,360,5
+17,DNN,361,4
+17,DNN,362,4
+17,DNN,363,3
+17,DNN,364,2
+17,DNN,365,4
+17,DNN,366,4
+17,DNN,367,5
+17,DNN,368,5
+17,DNN,369,2
+17,DNN,370,3
+17,DNN,371,3
+17,DNN,372,1
+17,DNN,373,5
+17,DNN,374,6
+17,DNN,375,1
+17,DNN,376,1
+17,DNN,377,6
+17,DNN,378,2
+17,DNN,379,4
+17,DNN,380,3
+17,DNN,381,3
+17,DNN,382,2
+17,DNN,383,4
+17,DNN,384,2
+17,DNN,385,3
+17,DNN,386,5
+17,DNN,387,3
+17,DNN,388,3
+17,DNN,389,7
+17,DNN,390,4
+17,DNN,391,2
+17,DNN,392,2
+17,DNN,393,3
+17,DNN,394,2
+17,DNN,395,5
+17,DNN,396,2
+17,DNN,397,1
+17,DNN,398,2
+17,DNN,399,5
+17,DNN + GNN,350,1
+17,DNN + GNN,351,2
+17,DNN + GNN,352,4
+17,DNN + GNN,353,5
+17,DNN + GNN,354,6
+17,DNN + GNN,355,2
+17,DNN + GNN,356,3
+17,DNN + GNN,357,3
+17,DNN + GNN,358,5
+17,DNN + GNN,359,1
+17,DNN + GNN,360,7
+17,DNN + GNN,361,4
+17,DNN + GNN,362,4
+17,DNN + GNN,363,3
+17,DNN + GNN,364,2
+17,DNN + GNN,365,4
+17,DNN + GNN,366,4
+17,DNN + GNN,367,5
+17,DNN + GNN,368,5
+17,DNN + GNN,369,2
+17,DNN + GNN,370,4
+17,DNN + GNN,371,3
+17,DNN + GNN,372,1
+17,DNN + GNN,373,6
+17,DNN + GNN,374,6
+17,DNN + GNN,375,1
+17,DNN + GNN,376,1
+17,DNN + GNN,377,5
+17,DNN + GNN,378,2
+17,DNN + GNN,379,4
+17,DNN + GNN,380,3
+17,DNN + GNN,381,2
+17,DNN + GNN,382,2
+17,DNN + GNN,383,4
+17,DNN + GNN,384,2
+17,DNN + GNN,385,3
+17,DNN + GNN,386,4
+17,DNN + GNN,387,3
+17,DNN + GNN,388,3
+17,DNN + GNN,389,7
+17,DNN + GNN,390,4
+17,DNN + GNN,391,2
+17,DNN + GNN,392,1
+17,DNN + GNN,393,2
+17,DNN + GNN,394,3
+17,DNN + GNN,395,5
+17,DNN + GNN,396,2
+17,DNN + GNN,397,1
+17,DNN + GNN,398,3
+17,DNN + GNN,399,5
+17,Best fixed (validation),400,2
+17,Best fixed (validation),401,2
+17,Best fixed (validation),402,5
+17,Best fixed (validation),403,5
+17,Best fixed (validation),404,5
+17,Best fixed (validation),405,2
+17,Best fixed (validation),406,2
+17,Best fixed (validation),407,2
+17,Best fixed (validation),408,4
+17,Best fixed (validation),409,1
+17,Best fixed (validation),410,5
+17,Best fixed (validation),411,4
+17,Best fixed (validation),412,3
+17,Best fixed (validation),413,3
+17,Best fixed (validation),414,2
+17,Best fixed (validation),415,1
+17,Best fixed (validation),416,2
+17,Best fixed (validation),417,1
+17,Best fixed (validation),418,3
+17,Best fixed (validation),419,5
+17,Best fixed (validation),420,2
+17,Best fixed (validation),421,3
+17,Best fixed (validation),422,1
+17,Best fixed (validation),423,3
+17,Best fixed (validation),424,2
+17,Best fixed (validation),425,3
+17,Best fixed (validation),426,8
+17,Best fixed (validation),427,4
+17,Best fixed (validation),428,6
+17,Best fixed (validation),429,4
+17,Best fixed (validation),430,3
+17,Best fixed (validation),431,5
+17,Best fixed (validation),432,4
+17,Best fixed (validation),433,0
+17,Best fixed (validation),434,6
+17,Best fixed (validation),435,8
+17,Best fixed (validation),436,4
+17,Best fixed (validation),437,3
+17,Best fixed (validation),438,1
+17,Best fixed (validation),439,3
+17,Best fixed (validation),440,2
+17,Best fixed (validation),441,4
+17,Best fixed (validation),442,4
+17,Best fixed (validation),443,5
+17,Best fixed (validation),444,4
+17,Best fixed (validation),445,2
+17,Best fixed (validation),446,6
+17,Best fixed (validation),447,1
+17,Best fixed (validation),448,3
+17,Best fixed (validation),449,3
+17,DNN,400,2
+17,DNN,401,3
+17,DNN,402,4
+17,DNN,403,5
+17,DNN,404,5
+17,DNN,405,2
+17,DNN,406,2
+17,DNN,407,2
+17,DNN,408,3
+17,DNN,409,2
+17,DNN,410,5
+17,DNN,411,4
+17,DNN,412,3
+17,DNN,413,3
+17,DNN,414,2
+17,DNN,415,2
+17,DNN,416,2
+17,DNN,417,1
+17,DNN,418,4
+17,DNN,419,5
+17,DNN,420,1
+17,DNN,421,2
+17,DNN,422,1
+17,DNN,423,3
+17,DNN,424,1
+17,DNN,425,3
+17,DNN,426,6
+17,DNN,427,4
+17,DNN,428,5
+17,DNN,429,4
+17,DNN,430,3
+17,DNN,431,5
+17,DNN,432,3
+17,DNN,433,0
+17,DNN,434,6
+17,DNN,435,9
+17,DNN,436,4
+17,DNN,437,2
+17,DNN,438,2
+17,DNN,439,3
+17,DNN,440,2
+17,DNN,441,4
+17,DNN,442,4
+17,DNN,443,5
+17,DNN,444,5
+17,DNN,445,1
+17,DNN,446,6
+17,DNN,447,1
+17,DNN,448,3
+17,DNN,449,2
+17,DNN + GNN,400,2
+17,DNN + GNN,401,3
+17,DNN + GNN,402,3
+17,DNN + GNN,403,5
+17,DNN + GNN,404,7
+17,DNN + GNN,405,2
+17,DNN + GNN,406,2
+17,DNN + GNN,407,2
+17,DNN + GNN,408,3
+17,DNN + GNN,409,2
+17,DNN + GNN,410,5
+17,DNN + GNN,411,3
+17,DNN + GNN,412,3
+17,DNN + GNN,413,4
+17,DNN + GNN,414,2
+17,DNN + GNN,415,2
+17,DNN + GNN,416,1
+17,DNN + GNN,417,1
+17,DNN + GNN,418,4
+17,DNN + GNN,419,5
+17,DNN + GNN,420,1
+17,DNN + GNN,421,2
+17,DNN + GNN,422,2
+17,DNN + GNN,423,3
+17,DNN + GNN,424,1
+17,DNN + GNN,425,3
+17,DNN + GNN,426,5
+17,DNN + GNN,427,4
+17,DNN + GNN,428,5
+17,DNN + GNN,429,5
+17,DNN + GNN,430,3
+17,DNN + GNN,431,4
+17,DNN + GNN,432,3
+17,DNN + GNN,433,0
+17,DNN + GNN,434,6
+17,DNN + GNN,435,9
+17,DNN + GNN,436,4
+17,DNN + GNN,437,2
+17,DNN + GNN,438,2
+17,DNN + GNN,439,3
+17,DNN + GNN,440,3
+17,DNN + GNN,441,4
+17,DNN + GNN,442,3
+17,DNN + GNN,443,5
+17,DNN + GNN,444,4
+17,DNN + GNN,445,1
+17,DNN + GNN,446,6
+17,DNN + GNN,447,1
+17,DNN + GNN,448,3
+17,DNN + GNN,449,2
+17,Best fixed (validation),450,3
+17,Best fixed (validation),451,0
+17,Best fixed (validation),452,2
+17,Best fixed (validation),453,1
+17,Best fixed (validation),454,4
+17,Best fixed (validation),455,0
+17,Best fixed (validation),456,0
+17,Best fixed (validation),457,0
+17,Best fixed (validation),458,0
+17,Best fixed (validation),459,1
+17,Best fixed (validation),460,0
+17,Best fixed (validation),461,0
+17,Best fixed (validation),462,1
+17,Best fixed (validation),463,1
+17,Best fixed (validation),464,4
+17,Best fixed (validation),465,4
+17,Best fixed (validation),466,0
+17,Best fixed (validation),467,1
+17,Best fixed (validation),468,2
+17,Best fixed (validation),469,0
+17,Best fixed (validation),470,1
+17,Best fixed (validation),471,2
+17,Best fixed (validation),472,2
+17,Best fixed (validation),473,3
+17,Best fixed (validation),474,1
+17,Best fixed (validation),475,1
+17,Best fixed (validation),476,0
+17,Best fixed (validation),477,5
+17,Best fixed (validation),478,2
+17,Best fixed (validation),479,0
+17,Best fixed (validation),480,2
+17,Best fixed (validation),481,2
+17,Best fixed (validation),482,2
+17,Best fixed (validation),483,2
+17,Best fixed (validation),484,1
+17,Best fixed (validation),485,3
+17,Best fixed (validation),486,0
+17,Best fixed (validation),487,0
+17,Best fixed (validation),488,3
+17,Best fixed (validation),489,0
+17,Best fixed (validation),490,0
+17,Best fixed (validation),491,4
+17,Best fixed (validation),492,1
+17,Best fixed (validation),493,2
+17,Best fixed (validation),494,0
+17,Best fixed (validation),495,0
+17,Best fixed (validation),496,0
+17,Best fixed (validation),497,1
+17,Best fixed (validation),498,1
+17,Best fixed (validation),499,1
+17,DNN,450,1
+17,DNN,451,0
+17,DNN,452,3
+17,DNN,453,1
+17,DNN,454,4
+17,DNN,455,0
+17,DNN,456,0
+17,DNN,457,0
+17,DNN,458,0
+17,DNN,459,1
+17,DNN,460,0
+17,DNN,461,0
+17,DNN,462,1
+17,DNN,463,0
+17,DNN,464,5
+17,DNN,465,5
+17,DNN,466,0
+17,DNN,467,2
+17,DNN,468,3
+17,DNN,469,0
+17,DNN,470,1
+17,DNN,471,1
+17,DNN,472,2
+17,DNN,473,3
+17,DNN,474,1
+17,DNN,475,1
+17,DNN,476,1
+17,DNN,477,4
+17,DNN,478,2
+17,DNN,479,1
+17,DNN,480,2
+17,DNN,481,2
+17,DNN,482,2
+17,DNN,483,2
+17,DNN,484,1
+17,DNN,485,2
+17,DNN,486,0
+17,DNN,487,0
+17,DNN,488,3
+17,DNN,489,0
+17,DNN,490,0
+17,DNN,491,2
+17,DNN,492,1
+17,DNN,493,2
+17,DNN,494,0
+17,DNN,495,0
+17,DNN,496,0
+17,DNN,497,0
+17,DNN,498,2
+17,DNN,499,1
+17,DNN + GNN,450,2
+17,DNN + GNN,451,0
+17,DNN + GNN,452,3
+17,DNN + GNN,453,1
+17,DNN + GNN,454,4
+17,DNN + GNN,455,0
+17,DNN + GNN,456,1
+17,DNN + GNN,457,0
+17,DNN + GNN,458,0
+17,DNN + GNN,459,1
+17,DNN + GNN,460,0
+17,DNN + GNN,461,0
+17,DNN + GNN,462,1
+17,DNN + GNN,463,1
+17,DNN + GNN,464,4
+17,DNN + GNN,465,5
+17,DNN + GNN,466,0
+17,DNN + GNN,467,2
+17,DNN + GNN,468,3
+17,DNN + GNN,469,0
+17,DNN + GNN,470,1
+17,DNN + GNN,471,1
+17,DNN + GNN,472,2
+17,DNN + GNN,473,3
+17,DNN + GNN,474,1
+17,DNN + GNN,475,1
+17,DNN + GNN,476,1
+17,DNN + GNN,477,3
+17,DNN + GNN,478,2
+17,DNN + GNN,479,1
+17,DNN + GNN,480,2
+17,DNN + GNN,481,1
+17,DNN + GNN,482,3
+17,DNN + GNN,483,2
+17,DNN + GNN,484,1
+17,DNN + GNN,485,2
+17,DNN + GNN,486,0
+17,DNN + GNN,487,0
+17,DNN + GNN,488,2
+17,DNN + GNN,489,0
+17,DNN + GNN,490,0
+17,DNN + GNN,491,2
+17,DNN + GNN,492,1
+17,DNN + GNN,493,2
+17,DNN + GNN,494,0
+17,DNN + GNN,495,0
+17,DNN + GNN,496,1
+17,DNN + GNN,497,0
+17,DNN + GNN,498,2
+17,DNN + GNN,499,1
+73,Best fixed (validation),0,1
+73,Best fixed (validation),1,0
+73,Best fixed (validation),2,1
+73,Best fixed (validation),3,0
+73,Best fixed (validation),4,0
+73,Best fixed (validation),5,0
+73,Best fixed (validation),6,1
+73,Best fixed (validation),7,0
+73,Best fixed (validation),8,2
+73,Best fixed (validation),9,2
+73,Best fixed (validation),10,1
+73,Best fixed (validation),11,1
+73,Best fixed (validation),12,0
+73,Best fixed (validation),13,0
+73,Best fixed (validation),14,0
+73,Best fixed (validation),15,2
+73,Best fixed (validation),16,0
+73,Best fixed (validation),17,0
+73,Best fixed (validation),18,0
+73,Best fixed (validation),19,3
+73,Best fixed (validation),20,0
+73,Best fixed (validation),21,0
+73,Best fixed (validation),22,0
+73,Best fixed (validation),23,1
+73,Best fixed (validation),24,1
+73,Best fixed (validation),25,1
+73,Best fixed (validation),26,3
+73,Best fixed (validation),27,2
+73,Best fixed (validation),28,0
+73,Best fixed (validation),29,1
+73,Best fixed (validation),30,0
+73,Best fixed (validation),31,2
+73,Best fixed (validation),32,2
+73,Best fixed (validation),33,0
+73,Best fixed (validation),34,1
+73,Best fixed (validation),35,1
+73,Best fixed (validation),36,1
+73,Best fixed (validation),37,2
+73,Best fixed (validation),38,0
+73,Best fixed (validation),39,0
+73,Best fixed (validation),40,1
+73,Best fixed (validation),41,2
+73,Best fixed (validation),42,1
+73,Best fixed (validation),43,2
+73,Best fixed (validation),44,1
+73,Best fixed (validation),45,0
+73,Best fixed (validation),46,0
+73,Best fixed (validation),47,1
+73,Best fixed (validation),48,1
+73,Best fixed (validation),49,1
+73,DNN,0,1
+73,DNN,1,1
+73,DNN,2,1
+73,DNN,3,0
+73,DNN,4,1
+73,DNN,5,0
+73,DNN,6,1
+73,DNN,7,0
+73,DNN,8,2
+73,DNN,9,1
+73,DNN,10,1
+73,DNN,11,1
+73,DNN,12,1
+73,DNN,13,1
+73,DNN,14,0
+73,DNN,15,2
+73,DNN,16,0
+73,DNN,17,0
+73,DNN,18,0
+73,DNN,19,2
+73,DNN,20,0
+73,DNN,21,1
+73,DNN,22,0
+73,DNN,23,1
+73,DNN,24,1
+73,DNN,25,2
+73,DNN,26,3
+73,DNN,27,2
+73,DNN,28,0
+73,DNN,29,2
+73,DNN,30,0
+73,DNN,31,2
+73,DNN,32,3
+73,DNN,33,0
+73,DNN,34,2
+73,DNN,35,1
+73,DNN,36,1
+73,DNN,37,2
+73,DNN,38,0
+73,DNN,39,0
+73,DNN,40,2
+73,DNN,41,2
+73,DNN,42,1
+73,DNN,43,2
+73,DNN,44,1
+73,DNN,45,0
+73,DNN,46,0
+73,DNN,47,0
+73,DNN,48,2
+73,DNN,49,0
+73,DNN + GNN,0,1
+73,DNN + GNN,1,1
+73,DNN + GNN,2,1
+73,DNN + GNN,3,0
+73,DNN + GNN,4,1
+73,DNN + GNN,5,0
+73,DNN + GNN,6,1
+73,DNN + GNN,7,0
+73,DNN + GNN,8,2
+73,DNN + GNN,9,0
+73,DNN + GNN,10,1
+73,DNN + GNN,11,1
+73,DNN + GNN,12,1
+73,DNN + GNN,13,1
+73,DNN + GNN,14,0
+73,DNN + GNN,15,2
+73,DNN + GNN,16,0
+73,DNN + GNN,17,0
+73,DNN + GNN,18,0
+73,DNN + GNN,19,2
+73,DNN + GNN,20,0
+73,DNN + GNN,21,1
+73,DNN + GNN,22,0
+73,DNN + GNN,23,1
+73,DNN + GNN,24,1
+73,DNN + GNN,25,2
+73,DNN + GNN,26,3
+73,DNN + GNN,27,2
+73,DNN + GNN,28,0
+73,DNN + GNN,29,2
+73,DNN + GNN,30,0
+73,DNN + GNN,31,2
+73,DNN + GNN,32,3
+73,DNN + GNN,33,0
+73,DNN + GNN,34,2
+73,DNN + GNN,35,1
+73,DNN + GNN,36,1
+73,DNN + GNN,37,2
+73,DNN + GNN,38,0
+73,DNN + GNN,39,0
+73,DNN + GNN,40,2
+73,DNN + GNN,41,2
+73,DNN + GNN,42,1
+73,DNN + GNN,43,2
+73,DNN + GNN,44,1
+73,DNN + GNN,45,0
+73,DNN + GNN,46,0
+73,DNN + GNN,47,1
+73,DNN + GNN,48,2
+73,DNN + GNN,49,0
+73,Best fixed (validation),50,0
+73,Best fixed (validation),51,2
+73,Best fixed (validation),52,0
+73,Best fixed (validation),53,0
+73,Best fixed (validation),54,0
+73,Best fixed (validation),55,0
+73,Best fixed (validation),56,1
+73,Best fixed (validation),57,1
+73,Best fixed (validation),58,2
+73,Best fixed (validation),59,1
+73,Best fixed (validation),60,1
+73,Best fixed (validation),61,1
+73,Best fixed (validation),62,3
+73,Best fixed (validation),63,1
+73,Best fixed (validation),64,0
+73,Best fixed (validation),65,1
+73,Best fixed (validation),66,0
+73,Best fixed (validation),67,0
+73,Best fixed (validation),68,2
+73,Best fixed (validation),69,2
+73,Best fixed (validation),70,0
+73,Best fixed (validation),71,0
+73,Best fixed (validation),72,2
+73,Best fixed (validation),73,0
+73,Best fixed (validation),74,1
+73,Best fixed (validation),75,1
+73,Best fixed (validation),76,0
+73,Best fixed (validation),77,2
+73,Best fixed (validation),78,1
+73,Best fixed (validation),79,1
+73,Best fixed (validation),80,1
+73,Best fixed (validation),81,2
+73,Best fixed (validation),82,1
+73,Best fixed (validation),83,0
+73,Best fixed (validation),84,1
+73,Best fixed (validation),85,1
+73,Best fixed (validation),86,0
+73,Best fixed (validation),87,0
+73,Best fixed (validation),88,1
+73,Best fixed (validation),89,0
+73,Best fixed (validation),90,1
+73,Best fixed (validation),91,1
+73,Best fixed (validation),92,0
+73,Best fixed (validation),93,2
+73,Best fixed (validation),94,0
+73,Best fixed (validation),95,1
+73,Best fixed (validation),96,1
+73,Best fixed (validation),97,0
+73,Best fixed (validation),98,0
+73,Best fixed (validation),99,1
+73,DNN,50,1
+73,DNN,51,1
+73,DNN,52,0
+73,DNN,53,0
+73,DNN,54,0
+73,DNN,55,0
+73,DNN,56,1
+73,DNN,57,1
+73,DNN,58,1
+73,DNN,59,1
+73,DNN,60,2
+73,DNN,61,1
+73,DNN,62,2
+73,DNN,63,2
+73,DNN,64,0
+73,DNN,65,1
+73,DNN,66,0
+73,DNN,67,0
+73,DNN,68,2
+73,DNN,69,2
+73,DNN,70,0
+73,DNN,71,0
+73,DNN,72,1
+73,DNN,73,0
+73,DNN,74,1
+73,DNN,75,1
+73,DNN,76,1
+73,DNN,77,2
+73,DNN,78,1
+73,DNN,79,1
+73,DNN,80,1
+73,DNN,81,2
+73,DNN,82,1
+73,DNN,83,0
+73,DNN,84,1
+73,DNN,85,1
+73,DNN,86,0
+73,DNN,87,0
+73,DNN,88,1
+73,DNN,89,0
+73,DNN,90,1
+73,DNN,91,1
+73,DNN,92,0
+73,DNN,93,1
+73,DNN,94,0
+73,DNN,95,1
+73,DNN,96,2
+73,DNN,97,0
+73,DNN,98,0
+73,DNN,99,1
+73,DNN + GNN,50,1
+73,DNN + GNN,51,1
+73,DNN + GNN,52,0
+73,DNN + GNN,53,0
+73,DNN + GNN,54,0
+73,DNN + GNN,55,0
+73,DNN + GNN,56,1
+73,DNN + GNN,57,1
+73,DNN + GNN,58,0
+73,DNN + GNN,59,1
+73,DNN + GNN,60,2
+73,DNN + GNN,61,1
+73,DNN + GNN,62,2
+73,DNN + GNN,63,2
+73,DNN + GNN,64,0
+73,DNN + GNN,65,1
+73,DNN + GNN,66,0
+73,DNN + GNN,67,0
+73,DNN + GNN,68,2
+73,DNN + GNN,69,2
+73,DNN + GNN,70,0
+73,DNN + GNN,71,0
+73,DNN + GNN,72,1
+73,DNN + GNN,73,0
+73,DNN + GNN,74,1
+73,DNN + GNN,75,1
+73,DNN + GNN,76,1
+73,DNN + GNN,77,2
+73,DNN + GNN,78,1
+73,DNN + GNN,79,1
+73,DNN + GNN,80,1
+73,DNN + GNN,81,2
+73,DNN + GNN,82,1
+73,DNN + GNN,83,0
+73,DNN + GNN,84,1
+73,DNN + GNN,85,1
+73,DNN + GNN,86,0
+73,DNN + GNN,87,0
+73,DNN + GNN,88,1
+73,DNN + GNN,89,0
+73,DNN + GNN,90,1
+73,DNN + GNN,91,1
+73,DNN + GNN,92,0
+73,DNN + GNN,93,1
+73,DNN + GNN,94,0
+73,DNN + GNN,95,1
+73,DNN + GNN,96,2
+73,DNN + GNN,97,0
+73,DNN + GNN,98,0
+73,DNN + GNN,99,1
+73,Best fixed (validation),100,0
+73,Best fixed (validation),101,1
+73,Best fixed (validation),102,1
+73,Best fixed (validation),103,2
+73,Best fixed (validation),104,1
+73,Best fixed (validation),105,0
+73,Best fixed (validation),106,0
+73,Best fixed (validation),107,3
+73,Best fixed (validation),108,1
+73,Best fixed (validation),109,1
+73,Best fixed (validation),110,2
+73,Best fixed (validation),111,0
+73,Best fixed (validation),112,3
+73,Best fixed (validation),113,0
+73,Best fixed (validation),114,1
+73,Best fixed (validation),115,1
+73,Best fixed (validation),116,2
+73,Best fixed (validation),117,2
+73,Best fixed (validation),118,0
+73,Best fixed (validation),119,1
+73,Best fixed (validation),120,1
+73,Best fixed (validation),121,1
+73,Best fixed (validation),122,2
+73,Best fixed (validation),123,1
+73,Best fixed (validation),124,1
+73,Best fixed (validation),125,1
+73,Best fixed (validation),126,2
+73,Best fixed (validation),127,5
+73,Best fixed (validation),128,1
+73,Best fixed (validation),129,2
+73,Best fixed (validation),130,1
+73,Best fixed (validation),131,1
+73,Best fixed (validation),132,1
+73,Best fixed (validation),133,1
+73,Best fixed (validation),134,0
+73,Best fixed (validation),135,2
+73,Best fixed (validation),136,1
+73,Best fixed (validation),137,2
+73,Best fixed (validation),138,4
+73,Best fixed (validation),139,1
+73,Best fixed (validation),140,2
+73,Best fixed (validation),141,3
+73,Best fixed (validation),142,3
+73,Best fixed (validation),143,0
+73,Best fixed (validation),144,3
+73,Best fixed (validation),145,0
+73,Best fixed (validation),146,2
+73,Best fixed (validation),147,1
+73,Best fixed (validation),148,0
+73,Best fixed (validation),149,1
+73,DNN,100,0
+73,DNN,101,1
+73,DNN,102,1
+73,DNN,103,2
+73,DNN,104,1
+73,DNN,105,0
+73,DNN,106,0
+73,DNN,107,2
+73,DNN,108,0
+73,DNN,109,1
+73,DNN,110,2
+73,DNN,111,0
+73,DNN,112,3
+73,DNN,113,0
+73,DNN,114,1
+73,DNN,115,1
+73,DNN,116,1
+73,DNN,117,2
+73,DNN,118,0
+73,DNN,119,2
+73,DNN,120,1
+73,DNN,121,2
+73,DNN,122,2
+73,DNN,123,0
+73,DNN,124,1
+73,DNN,125,1
+73,DNN,126,3
+73,DNN,127,4
+73,DNN,128,1
+73,DNN,129,2
+73,DNN,130,1
+73,DNN,131,2
+73,DNN,132,1
+73,DNN,133,1
+73,DNN,134,0
+73,DNN,135,1
+73,DNN,136,1
+73,DNN,137,2
+73,DNN,138,4
+73,DNN,139,1
+73,DNN,140,1
+73,DNN,141,3
+73,DNN,142,4
+73,DNN,143,0
+73,DNN,144,3
+73,DNN,145,0
+73,DNN,146,2
+73,DNN,147,1
+73,DNN,148,0
+73,DNN,149,1
+73,DNN + GNN,100,0
+73,DNN + GNN,101,1
+73,DNN + GNN,102,1
+73,DNN + GNN,103,2
+73,DNN + GNN,104,1
+73,DNN + GNN,105,0
+73,DNN + GNN,106,0
+73,DNN + GNN,107,2
+73,DNN + GNN,108,0
+73,DNN + GNN,109,0
+73,DNN + GNN,110,2
+73,DNN + GNN,111,0
+73,DNN + GNN,112,3
+73,DNN + GNN,113,0
+73,DNN + GNN,114,1
+73,DNN + GNN,115,1
+73,DNN + GNN,116,1
+73,DNN + GNN,117,2
+73,DNN + GNN,118,0
+73,DNN + GNN,119,2
+73,DNN + GNN,120,1
+73,DNN + GNN,121,2
+73,DNN + GNN,122,2
+73,DNN + GNN,123,0
+73,DNN + GNN,124,2
+73,DNN + GNN,125,1
+73,DNN + GNN,126,4
+73,DNN + GNN,127,4
+73,DNN + GNN,128,1
+73,DNN + GNN,129,2
+73,DNN + GNN,130,1
+73,DNN + GNN,131,2
+73,DNN + GNN,132,1
+73,DNN + GNN,133,1
+73,DNN + GNN,134,0
+73,DNN + GNN,135,1
+73,DNN + GNN,136,2
+73,DNN + GNN,137,2
+73,DNN + GNN,138,4
+73,DNN + GNN,139,1
+73,DNN + GNN,140,2
+73,DNN + GNN,141,3
+73,DNN + GNN,142,4
+73,DNN + GNN,143,0
+73,DNN + GNN,144,3
+73,DNN + GNN,145,0
+73,DNN + GNN,146,1
+73,DNN + GNN,147,1
+73,DNN + GNN,148,0
+73,DNN + GNN,149,1
+73,Best fixed (validation),150,0
+73,Best fixed (validation),151,0
+73,Best fixed (validation),152,1
+73,Best fixed (validation),153,0
+73,Best fixed (validation),154,0
+73,Best fixed (validation),155,2
+73,Best fixed (validation),156,2
+73,Best fixed (validation),157,1
+73,Best fixed (validation),158,3
+73,Best fixed (validation),159,1
+73,Best fixed (validation),160,2
+73,Best fixed (validation),161,2
+73,Best fixed (validation),162,1
+73,Best fixed (validation),163,0
+73,Best fixed (validation),164,4
+73,Best fixed (validation),165,1
+73,Best fixed (validation),166,1
+73,Best fixed (validation),167,1
+73,Best fixed (validation),168,3
+73,Best fixed (validation),169,0
+73,Best fixed (validation),170,0
+73,Best fixed (validation),171,1
+73,Best fixed (validation),172,3
+73,Best fixed (validation),173,1
+73,Best fixed (validation),174,1
+73,Best fixed (validation),175,1
+73,Best fixed (validation),176,0
+73,Best fixed (validation),177,1
+73,Best fixed (validation),178,2
+73,Best fixed (validation),179,0
+73,Best fixed (validation),180,1
+73,Best fixed (validation),181,2
+73,Best fixed (validation),182,2
+73,Best fixed (validation),183,0
+73,Best fixed (validation),184,1
+73,Best fixed (validation),185,1
+73,Best fixed (validation),186,2
+73,Best fixed (validation),187,1
+73,Best fixed (validation),188,0
+73,Best fixed (validation),189,0
+73,Best fixed (validation),190,0
+73,Best fixed (validation),191,1
+73,Best fixed (validation),192,2
+73,Best fixed (validation),193,1
+73,Best fixed (validation),194,2
+73,Best fixed (validation),195,2
+73,Best fixed (validation),196,1
+73,Best fixed (validation),197,3
+73,Best fixed (validation),198,0
+73,Best fixed (validation),199,1
+73,DNN,150,1
+73,DNN,151,0
+73,DNN,152,1
+73,DNN,153,0
+73,DNN,154,0
+73,DNN,155,2
+73,DNN,156,2
+73,DNN,157,2
+73,DNN,158,4
+73,DNN,159,1
+73,DNN,160,1
+73,DNN,161,3
+73,DNN,162,1
+73,DNN,163,0
+73,DNN,164,3
+73,DNN,165,1
+73,DNN,166,2
+73,DNN,167,1
+73,DNN,168,3
+73,DNN,169,0
+73,DNN,170,0
+73,DNN,171,1
+73,DNN,172,3
+73,DNN,173,1
+73,DNN,174,2
+73,DNN,175,1
+73,DNN,176,0
+73,DNN,177,0
+73,DNN,178,2
+73,DNN,179,1
+73,DNN,180,1
+73,DNN,181,2
+73,DNN,182,2
+73,DNN,183,0
+73,DNN,184,2
+73,DNN,185,2
+73,DNN,186,2
+73,DNN,187,1
+73,DNN,188,0
+73,DNN,189,0
+73,DNN,190,0
+73,DNN,191,1
+73,DNN,192,2
+73,DNN,193,1
+73,DNN,194,2
+73,DNN,195,3
+73,DNN,196,1
+73,DNN,197,3
+73,DNN,198,1
+73,DNN,199,1
+73,DNN + GNN,150,1
+73,DNN + GNN,151,0
+73,DNN + GNN,152,1
+73,DNN + GNN,153,0
+73,DNN + GNN,154,0
+73,DNN + GNN,155,2
+73,DNN + GNN,156,2
+73,DNN + GNN,157,2
+73,DNN + GNN,158,4
+73,DNN + GNN,159,1
+73,DNN + GNN,160,1
+73,DNN + GNN,161,3
+73,DNN + GNN,162,1
+73,DNN + GNN,163,0
+73,DNN + GNN,164,3
+73,DNN + GNN,165,1
+73,DNN + GNN,166,2
+73,DNN + GNN,167,1
+73,DNN + GNN,168,3
+73,DNN + GNN,169,0
+73,DNN + GNN,170,0
+73,DNN + GNN,171,1
+73,DNN + GNN,172,3
+73,DNN + GNN,173,1
+73,DNN + GNN,174,2
+73,DNN + GNN,175,1
+73,DNN + GNN,176,0
+73,DNN + GNN,177,0
+73,DNN + GNN,178,2
+73,DNN + GNN,179,1
+73,DNN + GNN,180,1
+73,DNN + GNN,181,2
+73,DNN + GNN,182,2
+73,DNN + GNN,183,0
+73,DNN + GNN,184,2
+73,DNN + GNN,185,2
+73,DNN + GNN,186,2
+73,DNN + GNN,187,1
+73,DNN + GNN,188,0
+73,DNN + GNN,189,0
+73,DNN + GNN,190,0
+73,DNN + GNN,191,1
+73,DNN + GNN,192,2
+73,DNN + GNN,193,1
+73,DNN + GNN,194,2
+73,DNN + GNN,195,3
+73,DNN + GNN,196,1
+73,DNN + GNN,197,4
+73,DNN + GNN,198,1
+73,DNN + GNN,199,1
+73,Best fixed (validation),200,3
+73,Best fixed (validation),201,3
+73,Best fixed (validation),202,2
+73,Best fixed (validation),203,1
+73,Best fixed (validation),204,1
+73,Best fixed (validation),205,6
+73,Best fixed (validation),206,2
+73,Best fixed (validation),207,3
+73,Best fixed (validation),208,2
+73,Best fixed (validation),209,3
+73,Best fixed (validation),210,3
+73,Best fixed (validation),211,3
+73,Best fixed (validation),212,3
+73,Best fixed (validation),213,1
+73,Best fixed (validation),214,2
+73,Best fixed (validation),215,1
+73,Best fixed (validation),216,2
+73,Best fixed (validation),217,3
+73,Best fixed (validation),218,1
+73,Best fixed (validation),219,1
+73,Best fixed (validation),220,2
+73,Best fixed (validation),221,1
+73,Best fixed (validation),222,2
+73,Best fixed (validation),223,1
+73,Best fixed (validation),224,3
+73,Best fixed (validation),225,1
+73,Best fixed (validation),226,2
+73,Best fixed (validation),227,3
+73,Best fixed (validation),228,5
+73,Best fixed (validation),229,1
+73,Best fixed (validation),230,5
+73,Best fixed (validation),231,3
+73,Best fixed (validation),232,0
+73,Best fixed (validation),233,2
+73,Best fixed (validation),234,4
+73,Best fixed (validation),235,3
+73,Best fixed (validation),236,3
+73,Best fixed (validation),237,1
+73,Best fixed (validation),238,4
+73,Best fixed (validation),239,6
+73,Best fixed (validation),240,0
+73,Best fixed (validation),241,3
+73,Best fixed (validation),242,1
+73,Best fixed (validation),243,5
+73,Best fixed (validation),244,4
+73,Best fixed (validation),245,3
+73,Best fixed (validation),246,2
+73,Best fixed (validation),247,2
+73,Best fixed (validation),248,0
+73,Best fixed (validation),249,0
+73,DNN,200,2
+73,DNN,201,3
+73,DNN,202,4
+73,DNN,203,3
+73,DNN,204,2
+73,DNN,205,6
+73,DNN,206,3
+73,DNN,207,4
+73,DNN,208,3
+73,DNN,209,4
+73,DNN,210,2
+73,DNN,211,3
+73,DNN,212,4
+73,DNN,213,2
+73,DNN,214,1
+73,DNN,215,2
+73,DNN,216,2
+73,DNN,217,3
+73,DNN,218,1
+73,DNN,219,1
+73,DNN,220,2
+73,DNN,221,1
+73,DNN,222,2
+73,DNN,223,2
+73,DNN,224,4
+73,DNN,225,1
+73,DNN,226,2
+73,DNN,227,3
+73,DNN,228,4
+73,DNN,229,4
+73,DNN,230,2
+73,DNN,231,3
+73,DNN,232,1
+73,DNN,233,2
+73,DNN,234,3
+73,DNN,235,2
+73,DNN,236,3
+73,DNN,237,0
+73,DNN,238,4
+73,DNN,239,5
+73,DNN,240,2
+73,DNN,241,4
+73,DNN,242,1
+73,DNN,243,6
+73,DNN,244,4
+73,DNN,245,3
+73,DNN,246,2
+73,DNN,247,2
+73,DNN,248,1
+73,DNN,249,0
+73,DNN + GNN,200,2
+73,DNN + GNN,201,3
+73,DNN + GNN,202,5
+73,DNN + GNN,203,4
+73,DNN + GNN,204,2
+73,DNN + GNN,205,6
+73,DNN + GNN,206,3
+73,DNN + GNN,207,4
+73,DNN + GNN,208,3
+73,DNN + GNN,209,4
+73,DNN + GNN,210,2
+73,DNN + GNN,211,3
+73,DNN + GNN,212,4
+73,DNN + GNN,213,2
+73,DNN + GNN,214,1
+73,DNN + GNN,215,2
+73,DNN + GNN,216,2
+73,DNN + GNN,217,3
+73,DNN + GNN,218,1
+73,DNN + GNN,219,1
+73,DNN + GNN,220,2
+73,DNN + GNN,221,1
+73,DNN + GNN,222,2
+73,DNN + GNN,223,2
+73,DNN + GNN,224,3
+73,DNN + GNN,225,1
+73,DNN + GNN,226,2
+73,DNN + GNN,227,3
+73,DNN + GNN,228,4
+73,DNN + GNN,229,4
+73,DNN + GNN,230,2
+73,DNN + GNN,231,3
+73,DNN + GNN,232,1
+73,DNN + GNN,233,2
+73,DNN + GNN,234,3
+73,DNN + GNN,235,2
+73,DNN + GNN,236,3
+73,DNN + GNN,237,0
+73,DNN + GNN,238,5
+73,DNN + GNN,239,5
+73,DNN + GNN,240,2
+73,DNN + GNN,241,4
+73,DNN + GNN,242,1
+73,DNN + GNN,243,6
+73,DNN + GNN,244,4
+73,DNN + GNN,245,3
+73,DNN + GNN,246,2
+73,DNN + GNN,247,2
+73,DNN + GNN,248,1
+73,DNN + GNN,249,0
+73,Best fixed (validation),250,2
+73,Best fixed (validation),251,5
+73,Best fixed (validation),252,1
+73,Best fixed (validation),253,3
+73,Best fixed (validation),254,2
+73,Best fixed (validation),255,3
+73,Best fixed (validation),256,2
+73,Best fixed (validation),257,2
+73,Best fixed (validation),258,2
+73,Best fixed (validation),259,3
+73,Best fixed (validation),260,3
+73,Best fixed (validation),261,3
+73,Best fixed (validation),262,0
+73,Best fixed (validation),263,1
+73,Best fixed (validation),264,3
+73,Best fixed (validation),265,1
+73,Best fixed (validation),266,3
+73,Best fixed (validation),267,1
+73,Best fixed (validation),268,2
+73,Best fixed (validation),269,2
+73,Best fixed (validation),270,4
+73,Best fixed (validation),271,1
+73,Best fixed (validation),272,2
+73,Best fixed (validation),273,2
+73,Best fixed (validation),274,1
+73,Best fixed (validation),275,4
+73,Best fixed (validation),276,4
+73,Best fixed (validation),277,4
+73,Best fixed (validation),278,0
+73,Best fixed (validation),279,2
+73,Best fixed (validation),280,2
+73,Best fixed (validation),281,3
+73,Best fixed (validation),282,3
+73,Best fixed (validation),283,1
+73,Best fixed (validation),284,1
+73,Best fixed (validation),285,2
+73,Best fixed (validation),286,4
+73,Best fixed (validation),287,1
+73,Best fixed (validation),288,3
+73,Best fixed (validation),289,3
+73,Best fixed (validation),290,0
+73,Best fixed (validation),291,1
+73,Best fixed (validation),292,2
+73,Best fixed (validation),293,0
+73,Best fixed (validation),294,3
+73,Best fixed (validation),295,4
+73,Best fixed (validation),296,1
+73,Best fixed (validation),297,4
+73,Best fixed (validation),298,3
+73,Best fixed (validation),299,3
+73,DNN,250,2
+73,DNN,251,5
+73,DNN,252,1
+73,DNN,253,3
+73,DNN,254,1
+73,DNN,255,2
+73,DNN,256,3
+73,DNN,257,1
+73,DNN,258,2
+73,DNN,259,3
+73,DNN,260,3
+73,DNN,261,3
+73,DNN,262,0
+73,DNN,263,2
+73,DNN,264,3
+73,DNN,265,1
+73,DNN,266,4
+73,DNN,267,1
+73,DNN,268,2
+73,DNN,269,3
+73,DNN,270,3
+73,DNN,271,1
+73,DNN,272,1
+73,DNN,273,3
+73,DNN,274,1
+73,DNN,275,4
+73,DNN,276,4
+73,DNN,277,3
+73,DNN,278,0
+73,DNN,279,2
+73,DNN,280,1
+73,DNN,281,3
+73,DNN,282,3
+73,DNN,283,1
+73,DNN,284,1
+73,DNN,285,2
+73,DNN,286,4
+73,DNN,287,1
+73,DNN,288,3
+73,DNN,289,4
+73,DNN,290,0
+73,DNN,291,2
+73,DNN,292,2
+73,DNN,293,0
+73,DNN,294,3
+73,DNN,295,4
+73,DNN,296,1
+73,DNN,297,4
+73,DNN,298,3
+73,DNN,299,4
+73,DNN + GNN,250,2
+73,DNN + GNN,251,5
+73,DNN + GNN,252,1
+73,DNN + GNN,253,3
+73,DNN + GNN,254,1
+73,DNN + GNN,255,2
+73,DNN + GNN,256,3
+73,DNN + GNN,257,1
+73,DNN + GNN,258,2
+73,DNN + GNN,259,3
+73,DNN + GNN,260,3
+73,DNN + GNN,261,3
+73,DNN + GNN,262,0
+73,DNN + GNN,263,2
+73,DNN + GNN,264,3
+73,DNN + GNN,265,1
+73,DNN + GNN,266,4
+73,DNN + GNN,267,1
+73,DNN + GNN,268,2
+73,DNN + GNN,269,3
+73,DNN + GNN,270,4
+73,DNN + GNN,271,1
+73,DNN + GNN,272,1
+73,DNN + GNN,273,3
+73,DNN + GNN,274,1
+73,DNN + GNN,275,4
+73,DNN + GNN,276,4
+73,DNN + GNN,277,3
+73,DNN + GNN,278,0
+73,DNN + GNN,279,2
+73,DNN + GNN,280,1
+73,DNN + GNN,281,3
+73,DNN + GNN,282,3
+73,DNN + GNN,283,1
+73,DNN + GNN,284,1
+73,DNN + GNN,285,1
+73,DNN + GNN,286,3
+73,DNN + GNN,287,2
+73,DNN + GNN,288,3
+73,DNN + GNN,289,4
+73,DNN + GNN,290,0
+73,DNN + GNN,291,3
+73,DNN + GNN,292,2
+73,DNN + GNN,293,0
+73,DNN + GNN,294,3
+73,DNN + GNN,295,4
+73,DNN + GNN,296,1
+73,DNN + GNN,297,4
+73,DNN + GNN,298,3
+73,DNN + GNN,299,5
+73,Best fixed (validation),300,5
+73,Best fixed (validation),301,1
+73,Best fixed (validation),302,5
+73,Best fixed (validation),303,1
+73,Best fixed (validation),304,6
+73,Best fixed (validation),305,3
+73,Best fixed (validation),306,6
+73,Best fixed (validation),307,0
+73,Best fixed (validation),308,2
+73,Best fixed (validation),309,3
+73,Best fixed (validation),310,4
+73,Best fixed (validation),311,4
+73,Best fixed (validation),312,3
+73,Best fixed (validation),313,8
+73,Best fixed (validation),314,3
+73,Best fixed (validation),315,6
+73,Best fixed (validation),316,3
+73,Best fixed (validation),317,0
+73,Best fixed (validation),318,2
+73,Best fixed (validation),319,4
+73,Best fixed (validation),320,1
+73,Best fixed (validation),321,2
+73,Best fixed (validation),322,3
+73,Best fixed (validation),323,3
+73,Best fixed (validation),324,1
+73,Best fixed (validation),325,1
+73,Best fixed (validation),326,4
+73,Best fixed (validation),327,6
+73,Best fixed (validation),328,5
+73,Best fixed (validation),329,3
+73,Best fixed (validation),330,3
+73,Best fixed (validation),331,4
+73,Best fixed (validation),332,2
+73,Best fixed (validation),333,4
+73,Best fixed (validation),334,4
+73,Best fixed (validation),335,1
+73,Best fixed (validation),336,5
+73,Best fixed (validation),337,2
+73,Best fixed (validation),338,8
+73,Best fixed (validation),339,3
+73,Best fixed (validation),340,3
+73,Best fixed (validation),341,0
+73,Best fixed (validation),342,2
+73,Best fixed (validation),343,0
+73,Best fixed (validation),344,3
+73,Best fixed (validation),345,1
+73,Best fixed (validation),346,4
+73,Best fixed (validation),347,6
+73,Best fixed (validation),348,4
+73,Best fixed (validation),349,3
+73,DNN,300,5
+73,DNN,301,1
+73,DNN,302,5
+73,DNN,303,2
+73,DNN,304,6
+73,DNN,305,3
+73,DNN,306,6
+73,DNN,307,0
+73,DNN,308,2
+73,DNN,309,0
+73,DNN,310,4
+73,DNN,311,4
+73,DNN,312,3
+73,DNN,313,8
+73,DNN,314,1
+73,DNN,315,6
+73,DNN,316,1
+73,DNN,317,2
+73,DNN,318,2
+73,DNN,319,4
+73,DNN,320,2
+73,DNN,321,2
+73,DNN,322,4
+73,DNN,323,3
+73,DNN,324,1
+73,DNN,325,2
+73,DNN,326,2
+73,DNN,327,7
+73,DNN,328,5
+73,DNN,329,2
+73,DNN,330,2
+73,DNN,331,4
+73,DNN,332,3
+73,DNN,333,5
+73,DNN,334,3
+73,DNN,335,1
+73,DNN,336,7
+73,DNN,337,2
+73,DNN,338,8
+73,DNN,339,3
+73,DNN,340,3
+73,DNN,341,1
+73,DNN,342,2
+73,DNN,343,0
+73,DNN,344,4
+73,DNN,345,1
+73,DNN,346,4
+73,DNN,347,6
+73,DNN,348,3
+73,DNN,349,4
+73,DNN + GNN,300,5
+73,DNN + GNN,301,1
+73,DNN + GNN,302,5
+73,DNN + GNN,303,2
+73,DNN + GNN,304,5
+73,DNN + GNN,305,3
+73,DNN + GNN,306,6
+73,DNN + GNN,307,0
+73,DNN + GNN,308,2
+73,DNN + GNN,309,0
+73,DNN + GNN,310,4
+73,DNN + GNN,311,3
+73,DNN + GNN,312,4
+73,DNN + GNN,313,8
+73,DNN + GNN,314,1
+73,DNN + GNN,315,6
+73,DNN + GNN,316,1
+73,DNN + GNN,317,4
+73,DNN + GNN,318,2
+73,DNN + GNN,319,4
+73,DNN + GNN,320,2
+73,DNN + GNN,321,2
+73,DNN + GNN,322,4
+73,DNN + GNN,323,3
+73,DNN + GNN,324,1
+73,DNN + GNN,325,2
+73,DNN + GNN,326,2
+73,DNN + GNN,327,7
+73,DNN + GNN,328,5
+73,DNN + GNN,329,3
+73,DNN + GNN,330,2
+73,DNN + GNN,331,4
+73,DNN + GNN,332,3
+73,DNN + GNN,333,5
+73,DNN + GNN,334,3
+73,DNN + GNN,335,1
+73,DNN + GNN,336,6
+73,DNN + GNN,337,2
+73,DNN + GNN,338,7
+73,DNN + GNN,339,3
+73,DNN + GNN,340,3
+73,DNN + GNN,341,1
+73,DNN + GNN,342,2
+73,DNN + GNN,343,0
+73,DNN + GNN,344,5
+73,DNN + GNN,345,1
+73,DNN + GNN,346,4
+73,DNN + GNN,347,6
+73,DNN + GNN,348,3
+73,DNN + GNN,349,4
+73,Best fixed (validation),350,0
+73,Best fixed (validation),351,4
+73,Best fixed (validation),352,5
+73,Best fixed (validation),353,6
+73,Best fixed (validation),354,6
+73,Best fixed (validation),355,3
+73,Best fixed (validation),356,4
+73,Best fixed (validation),357,3
+73,Best fixed (validation),358,6
+73,Best fixed (validation),359,1
+73,Best fixed (validation),360,6
+73,Best fixed (validation),361,3
+73,Best fixed (validation),362,5
+73,Best fixed (validation),363,4
+73,Best fixed (validation),364,2
+73,Best fixed (validation),365,4
+73,Best fixed (validation),366,4
+73,Best fixed (validation),367,5
+73,Best fixed (validation),368,5
+73,Best fixed (validation),369,2
+73,Best fixed (validation),370,2
+73,Best fixed (validation),371,4
+73,Best fixed (validation),372,1
+73,Best fixed (validation),373,5
+73,Best fixed (validation),374,6
+73,Best fixed (validation),375,0
+73,Best fixed (validation),376,1
+73,Best fixed (validation),377,7
+73,Best fixed (validation),378,2
+73,Best fixed (validation),379,4
+73,Best fixed (validation),380,3
+73,Best fixed (validation),381,4
+73,Best fixed (validation),382,1
+73,Best fixed (validation),383,4
+73,Best fixed (validation),384,2
+73,Best fixed (validation),385,3
+73,Best fixed (validation),386,6
+73,Best fixed (validation),387,5
+73,Best fixed (validation),388,2
+73,Best fixed (validation),389,8
+73,Best fixed (validation),390,5
+73,Best fixed (validation),391,2
+73,Best fixed (validation),392,2
+73,Best fixed (validation),393,2
+73,Best fixed (validation),394,2
+73,Best fixed (validation),395,5
+73,Best fixed (validation),396,1
+73,Best fixed (validation),397,1
+73,Best fixed (validation),398,4
+73,Best fixed (validation),399,6
+73,DNN,350,0
+73,DNN,351,3
+73,DNN,352,4
+73,DNN,353,5
+73,DNN,354,6
+73,DNN,355,2
+73,DNN,356,3
+73,DNN,357,3
+73,DNN,358,6
+73,DNN,359,1
+73,DNN,360,5
+73,DNN,361,4
+73,DNN,362,4
+73,DNN,363,3
+73,DNN,364,2
+73,DNN,365,4
+73,DNN,366,4
+73,DNN,367,5
+73,DNN,368,5
+73,DNN,369,2
+73,DNN,370,3
+73,DNN,371,3
+73,DNN,372,1
+73,DNN,373,5
+73,DNN,374,6
+73,DNN,375,1
+73,DNN,376,1
+73,DNN,377,6
+73,DNN,378,2
+73,DNN,379,4
+73,DNN,380,3
+73,DNN,381,3
+73,DNN,382,2
+73,DNN,383,4
+73,DNN,384,2
+73,DNN,385,3
+73,DNN,386,5
+73,DNN,387,4
+73,DNN,388,3
+73,DNN,389,7
+73,DNN,390,4
+73,DNN,391,2
+73,DNN,392,2
+73,DNN,393,3
+73,DNN,394,2
+73,DNN,395,5
+73,DNN,396,2
+73,DNN,397,1
+73,DNN,398,2
+73,DNN,399,5
+73,DNN + GNN,350,1
+73,DNN + GNN,351,3
+73,DNN + GNN,352,4
+73,DNN + GNN,353,5
+73,DNN + GNN,354,6
+73,DNN + GNN,355,2
+73,DNN + GNN,356,3
+73,DNN + GNN,357,3
+73,DNN + GNN,358,7
+73,DNN + GNN,359,1
+73,DNN + GNN,360,5
+73,DNN + GNN,361,4
+73,DNN + GNN,362,4
+73,DNN + GNN,363,3
+73,DNN + GNN,364,2
+73,DNN + GNN,365,3
+73,DNN + GNN,366,4
+73,DNN + GNN,367,5
+73,DNN + GNN,368,5
+73,DNN + GNN,369,2
+73,DNN + GNN,370,4
+73,DNN + GNN,371,3
+73,DNN + GNN,372,1
+73,DNN + GNN,373,5
+73,DNN + GNN,374,6
+73,DNN + GNN,375,1
+73,DNN + GNN,376,1
+73,DNN + GNN,377,6
+73,DNN + GNN,378,1
+73,DNN + GNN,379,4
+73,DNN + GNN,380,3
+73,DNN + GNN,381,3
+73,DNN + GNN,382,2
+73,DNN + GNN,383,3
+73,DNN + GNN,384,2
+73,DNN + GNN,385,3
+73,DNN + GNN,386,5
+73,DNN + GNN,387,3
+73,DNN + GNN,388,3
+73,DNN + GNN,389,7
+73,DNN + GNN,390,4
+73,DNN + GNN,391,2
+73,DNN + GNN,392,1
+73,DNN + GNN,393,3
+73,DNN + GNN,394,2
+73,DNN + GNN,395,4
+73,DNN + GNN,396,2
+73,DNN + GNN,397,2
+73,DNN + GNN,398,3
+73,DNN + GNN,399,5
+73,Best fixed (validation),400,2
+73,Best fixed (validation),401,2
+73,Best fixed (validation),402,5
+73,Best fixed (validation),403,5
+73,Best fixed (validation),404,5
+73,Best fixed (validation),405,2
+73,Best fixed (validation),406,2
+73,Best fixed (validation),407,2
+73,Best fixed (validation),408,4
+73,Best fixed (validation),409,1
+73,Best fixed (validation),410,5
+73,Best fixed (validation),411,4
+73,Best fixed (validation),412,3
+73,Best fixed (validation),413,3
+73,Best fixed (validation),414,2
+73,Best fixed (validation),415,1
+73,Best fixed (validation),416,2
+73,Best fixed (validation),417,1
+73,Best fixed (validation),418,3
+73,Best fixed (validation),419,5
+73,Best fixed (validation),420,2
+73,Best fixed (validation),421,3
+73,Best fixed (validation),422,1
+73,Best fixed (validation),423,3
+73,Best fixed (validation),424,2
+73,Best fixed (validation),425,3
+73,Best fixed (validation),426,8
+73,Best fixed (validation),427,4
+73,Best fixed (validation),428,6
+73,Best fixed (validation),429,4
+73,Best fixed (validation),430,3
+73,Best fixed (validation),431,5
+73,Best fixed (validation),432,4
+73,Best fixed (validation),433,0
+73,Best fixed (validation),434,6
+73,Best fixed (validation),435,8
+73,Best fixed (validation),436,4
+73,Best fixed (validation),437,3
+73,Best fixed (validation),438,1
+73,Best fixed (validation),439,3
+73,Best fixed (validation),440,2
+73,Best fixed (validation),441,4
+73,Best fixed (validation),442,4
+73,Best fixed (validation),443,5
+73,Best fixed (validation),444,4
+73,Best fixed (validation),445,2
+73,Best fixed (validation),446,6
+73,Best fixed (validation),447,1
+73,Best fixed (validation),448,3
+73,Best fixed (validation),449,3
+73,DNN,400,2
+73,DNN,401,2
+73,DNN,402,5
+73,DNN,403,5
+73,DNN,404,5
+73,DNN,405,2
+73,DNN,406,2
+73,DNN,407,2
+73,DNN,408,3
+73,DNN,409,2
+73,DNN,410,5
+73,DNN,411,4
+73,DNN,412,3
+73,DNN,413,3
+73,DNN,414,2
+73,DNN,415,2
+73,DNN,416,2
+73,DNN,417,1
+73,DNN,418,4
+73,DNN,419,5
+73,DNN,420,1
+73,DNN,421,2
+73,DNN,422,1
+73,DNN,423,3
+73,DNN,424,2
+73,DNN,425,3
+73,DNN,426,6
+73,DNN,427,4
+73,DNN,428,5
+73,DNN,429,4
+73,DNN,430,3
+73,DNN,431,5
+73,DNN,432,3
+73,DNN,433,0
+73,DNN,434,6
+73,DNN,435,9
+73,DNN,436,4
+73,DNN,437,2
+73,DNN,438,2
+73,DNN,439,3
+73,DNN,440,2
+73,DNN,441,4
+73,DNN,442,4
+73,DNN,443,5
+73,DNN,444,5
+73,DNN,445,1
+73,DNN,446,6
+73,DNN,447,1
+73,DNN,448,3
+73,DNN,449,2
+73,DNN + GNN,400,2
+73,DNN + GNN,401,2
+73,DNN + GNN,402,4
+73,DNN + GNN,403,5
+73,DNN + GNN,404,5
+73,DNN + GNN,405,2
+73,DNN + GNN,406,2
+73,DNN + GNN,407,2
+73,DNN + GNN,408,3
+73,DNN + GNN,409,2
+73,DNN + GNN,410,5
+73,DNN + GNN,411,4
+73,DNN + GNN,412,3
+73,DNN + GNN,413,3
+73,DNN + GNN,414,2
+73,DNN + GNN,415,2
+73,DNN + GNN,416,2
+73,DNN + GNN,417,1
+73,DNN + GNN,418,4
+73,DNN + GNN,419,5
+73,DNN + GNN,420,1
+73,DNN + GNN,421,2
+73,DNN + GNN,422,0
+73,DNN + GNN,423,3
+73,DNN + GNN,424,1
+73,DNN + GNN,425,4
+73,DNN + GNN,426,7
+73,DNN + GNN,427,4
+73,DNN + GNN,428,5
+73,DNN + GNN,429,4
+73,DNN + GNN,430,3
+73,DNN + GNN,431,5
+73,DNN + GNN,432,3
+73,DNN + GNN,433,0
+73,DNN + GNN,434,6
+73,DNN + GNN,435,8
+73,DNN + GNN,436,4
+73,DNN + GNN,437,2
+73,DNN + GNN,438,2
+73,DNN + GNN,439,3
+73,DNN + GNN,440,2
+73,DNN + GNN,441,4
+73,DNN + GNN,442,4
+73,DNN + GNN,443,5
+73,DNN + GNN,444,4
+73,DNN + GNN,445,1
+73,DNN + GNN,446,6
+73,DNN + GNN,447,1
+73,DNN + GNN,448,2
+73,DNN + GNN,449,2
+73,Best fixed (validation),450,3
+73,Best fixed (validation),451,0
+73,Best fixed (validation),452,2
+73,Best fixed (validation),453,1
+73,Best fixed (validation),454,4
+73,Best fixed (validation),455,0
+73,Best fixed (validation),456,0
+73,Best fixed (validation),457,0
+73,Best fixed (validation),458,0
+73,Best fixed (validation),459,1
+73,Best fixed (validation),460,0
+73,Best fixed (validation),461,0
+73,Best fixed (validation),462,1
+73,Best fixed (validation),463,1
+73,Best fixed (validation),464,4
+73,Best fixed (validation),465,4
+73,Best fixed (validation),466,0
+73,Best fixed (validation),467,1
+73,Best fixed (validation),468,2
+73,Best fixed (validation),469,0
+73,Best fixed (validation),470,1
+73,Best fixed (validation),471,2
+73,Best fixed (validation),472,2
+73,Best fixed (validation),473,3
+73,Best fixed (validation),474,1
+73,Best fixed (validation),475,1
+73,Best fixed (validation),476,0
+73,Best fixed (validation),477,5
+73,Best fixed (validation),478,2
+73,Best fixed (validation),479,0
+73,Best fixed (validation),480,2
+73,Best fixed (validation),481,2
+73,Best fixed (validation),482,2
+73,Best fixed (validation),483,2
+73,Best fixed (validation),484,1
+73,Best fixed (validation),485,3
+73,Best fixed (validation),486,0
+73,Best fixed (validation),487,0
+73,Best fixed (validation),488,3
+73,Best fixed (validation),489,0
+73,Best fixed (validation),490,0
+73,Best fixed (validation),491,4
+73,Best fixed (validation),492,1
+73,Best fixed (validation),493,2
+73,Best fixed (validation),494,0
+73,Best fixed (validation),495,0
+73,Best fixed (validation),496,0
+73,Best fixed (validation),497,1
+73,Best fixed (validation),498,1
+73,Best fixed (validation),499,1
+73,DNN,450,1
+73,DNN,451,0
+73,DNN,452,3
+73,DNN,453,1
+73,DNN,454,4
+73,DNN,455,0
+73,DNN,456,0
+73,DNN,457,0
+73,DNN,458,0
+73,DNN,459,1
+73,DNN,460,0
+73,DNN,461,0
+73,DNN,462,1
+73,DNN,463,0
+73,DNN,464,4
+73,DNN,465,5
+73,DNN,466,0
+73,DNN,467,1
+73,DNN,468,3
+73,DNN,469,0
+73,DNN,470,1
+73,DNN,471,1
+73,DNN,472,2
+73,DNN,473,3
+73,DNN,474,1
+73,DNN,475,0
+73,DNN,476,1
+73,DNN,477,4
+73,DNN,478,2
+73,DNN,479,1
+73,DNN,480,2
+73,DNN,481,2
+73,DNN,482,2
+73,DNN,483,2
+73,DNN,484,1
+73,DNN,485,2
+73,DNN,486,0
+73,DNN,487,0
+73,DNN,488,3
+73,DNN,489,0
+73,DNN,490,0
+73,DNN,491,2
+73,DNN,492,1
+73,DNN,493,2
+73,DNN,494,0
+73,DNN,495,0
+73,DNN,496,0
+73,DNN,497,0
+73,DNN,498,2
+73,DNN,499,1
+73,DNN + GNN,450,1
+73,DNN + GNN,451,0
+73,DNN + GNN,452,3
+73,DNN + GNN,453,1
+73,DNN + GNN,454,4
+73,DNN + GNN,455,0
+73,DNN + GNN,456,0
+73,DNN + GNN,457,0
+73,DNN + GNN,458,0
+73,DNN + GNN,459,1
+73,DNN + GNN,460,0
+73,DNN + GNN,461,0
+73,DNN + GNN,462,1
+73,DNN + GNN,463,0
+73,DNN + GNN,464,5
+73,DNN + GNN,465,5
+73,DNN + GNN,466,0
+73,DNN + GNN,467,2
+73,DNN + GNN,468,2
+73,DNN + GNN,469,0
+73,DNN + GNN,470,1
+73,DNN + GNN,471,1
+73,DNN + GNN,472,2
+73,DNN + GNN,473,3
+73,DNN + GNN,474,1
+73,DNN + GNN,475,1
+73,DNN + GNN,476,1
+73,DNN + GNN,477,3
+73,DNN + GNN,478,2
+73,DNN + GNN,479,1
+73,DNN + GNN,480,2
+73,DNN + GNN,481,2
+73,DNN + GNN,482,2
+73,DNN + GNN,483,2
+73,DNN + GNN,484,1
+73,DNN + GNN,485,2
+73,DNN + GNN,486,0
+73,DNN + GNN,487,0
+73,DNN + GNN,488,2
+73,DNN + GNN,489,0
+73,DNN + GNN,490,0
+73,DNN + GNN,491,2
+73,DNN + GNN,492,1
+73,DNN + GNN,493,1
+73,DNN + GNN,494,0
+73,DNN + GNN,495,0
+73,DNN + GNN,496,0
+73,DNN + GNN,497,0
+73,DNN + GNN,498,2
+73,DNN + GNN,499,1
