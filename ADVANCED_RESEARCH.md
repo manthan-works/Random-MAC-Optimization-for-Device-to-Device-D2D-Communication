@@ -20,7 +20,7 @@ For the full six-seed research experiment:
 python -m advanced_study --preset standard --output-root results/advanced
 ```
 
-Alternatively open `notebooks/D2D_MAC_IRSA_Advanced_Study.ipynb` from the project root. The notebook uses the same public `run_experiment()` interface.
+Alternatively open `notebooks/D2D_MAC_IRSA_Advanced_Study.ipynb`. The notebook is **fully self-contained**: every implementation cell is embedded, so it can be uploaded directly to Kaggle or another GPU notebook environment without copying the `advanced_study` package. It automatically uses up to two visible GPUs and falls back to one GPU or CPU. The package remains available for local development, CLI execution, and tests.
 
 The only runtime dependencies are those already used by the revised project: Python, NumPy, PyTorch, and Matplotlib. Tests use pytest. Each run creates a fresh output directory; no existing result is overwritten.
 
