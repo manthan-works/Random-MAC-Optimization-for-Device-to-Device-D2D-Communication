@@ -1,0 +1,19 @@
+{
+  "queue_rule": "Mix 1/8",
+  "selection": "minimum pooled loss, bank order breaks ties",
+  "validation_split": 33101,
+  "validation_episodes": 64,
+  "test_split": 33102,
+  "test_episodes": 192,
+  "snapshot_split": 33103,
+  "layouts_per_condition": 120,
+  "draws": 8,
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503,
+    601
+  ]
+}

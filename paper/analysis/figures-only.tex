@@ -1,0 +1,25 @@
+% Build from paper/analysis with tectonic figures-only.tex
+\documentclass[10pt]{article}
+\usepackage[a4paper,textwidth=516bp,top=37bp,bottom=32bp,noheadfoot]{geometry}
+\usepackage{graphicx}
+\graphicspath{{../overleaf/figures/}}
+\usepackage{newtxtext,newtxmath}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Graph Neural Networks for Adaptive Random Access in Half-Duplex D2D Communication (Figures)},pdfauthor={Manthan Mittal}}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\newcommand{\panel}[4]{\begin{minipage}[t]{250bp}\vspace{0pt}%
+\parbox[c][#1bp][c]{\linewidth}{\includegraphics[width=\linewidth]{#2.pdf}}\par\vspace{7pt}%
+\raggedright\fontsize{9}{11}\selectfont\textbf{Fig.\ #3.}\enspace #4\par\end{minipage}}
+\begin{document}
+{\centering\fontsize{16}{18}\selectfont Graph Neural Networks for Adaptive Random Access\\in Half-Duplex D2D Communication\par\vspace{6pt}\normalsize Manthan Mittal\par}
+\vspace{10bp}\hrule\vspace{18bp}
+\panel{129}{receiver}{1}{R transmits in slots 3 and 6. It recovers S from the collision in slot 1 by subtracting the packet it heard alone in slot 2.}\hfill
+\panel{129}{policy}{2}{Two rounds of graph messages correct the local scores. The sender draws a copy count and selects three of the 20 slots in this example.}
+\par\vspace{23bp}
+\panel{156}{paired}{3}{Delivery under the full GNN minus delivery under each alternative. Circles represent the 480 original layouts and diamonds the 1,440 new layouts. Bars show pointwise 95\% bootstrap intervals.}\hfill
+\panel{156}{conditions}{4}{Delivery under the full GNN minus delivery under the matched DNN in each of 12 conditions. Each estimate averages six training seeds and 40 shared layouts. All 95\% bootstrap intervals include zero.}
+\par\vspace{24bp}
+\includegraphics[width=\linewidth]{queues.pdf}
+\par\vspace{7pt}{\fontsize{9}{11}\selectfont\textbf{Fig.\ 5.}\enspace Cumulative delivery in 192 episodes. (a) The key gives the fraction of all arrivals delivered by 150 slots, where the three curves almost coincide. (b) The queue GNN leads Mix 1/8 after 50 slots. Mix 1/8 leads by 200 slots. Bars show pointwise 95\% bootstrap intervals in percentage points (pp).\par}
+\end{document}

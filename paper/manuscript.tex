@@ -1,0 +1,442 @@
+% Compile with XeLaTeX or Tectonic. All four figures are vector PDFs.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=25mm,right=25mm,top=24mm,bottom=24mm,headheight=14pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,microtype,newtxtext,newtxmath}
+\usepackage{titlesec,fancyhdr,caption,float,hyperref}
+\definecolor{navy}{HTML}{173A55}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{slate}{HTML}{425A69}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Do graph messages improve finite-frame random access between paired devices?},
+pdfauthor={Manthan J Mittal}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{slate}Finite-frame random access between paired devices}
+\fancyhead[R]{\sffamily\small\color{slate}M. J. Mittal}
+\fancyfoot[C]{\sffamily\small\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{teal}}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{13pt}{5pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\captionsetup{font=small,labelfont={bf,color=navy},labelsep=period,singlelinecheck=false}
+\captionsetup[table]{position=top}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.6pt plus 1pt minus 1pt}
+\setlength{\intextsep}{9pt plus 1pt minus 2pt}
+\setlength{\emergencystretch}{1.3em}
+\renewcommand{\arraystretch}{1.17}
+\linespread{1.05}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{21}{24}\selectfont\bfseries\color{navy}Do graph messages improve finite-frame\\random access between paired devices?\par}
+\vspace{6pt}
+{\large Manthan J Mittal\par}
+\end{center}
+
+\section*{Abstract}
+In a half-duplex network, a sender can estimate contention from the number of active devices its intended receiver hears. We ask whether exchanging learned messages between neighbours improves delivery once the sender knows this count and the receiver's activity. We study finite-frame irregular repetition slotted ALOHA between paired devices, fixing the mean at three copies per active sender. Across six training seeds and 480 simulated layouts, delivery averaged 93.093\% for a graph neural network and 92.972\% for a parameter-matched local network, weighting all 12 operating conditions equally. The paired difference was 0.121 percentage points (95\% bootstrap interval $[-0.080,0.329]$). On 1,440 fresh layouts the difference was 0.101 points $[-0.009,0.206]$. On these new layouts, permuting the message graph at inference changed 0.105\% of the sampled repetition counts. In 192 additional moving-network episodes, the queue-trained graph policy delivered 73.31\% of arrivals within 50 slots, compared with 50.53\% for a fixed rule selected to minimise queue loss. By the 300-slot deadline the fixed rule led by 6.87 points. We found no clear gain from graph messages. The preferred repetition rule depended on how soon packets needed to arrive.
+
+\textit{Keywords.} Device-to-device communication, random access, irregular repetition slotted ALOHA, graph neural networks, successive interference cancellation.
+
+\section{Introduction}
+
+A device repeats a packet because its peer may miss the first copy. In a half-duplex network, a second transmission also costs the sender a chance to listen. If two peers choose the same slots, neither can hear the other. An extra copy from a third device can interfere with reception in one slot and allow cancellation in another. This makes the peer's view of the channel relevant to the sender's choice.
+
+Irregular repetition slotted ALOHA (IRSA) lets a sender draw the number of copies from a probability distribution \cite{liva}. A natural way to adapt that distribution is to learn from the graph of audible links. The benefit of doing so depends on the information already available. A sender that knows how many active devices its peer hears may have little use for a detailed description of their neighbourhoods. Conversely, two receivers with the same count may face very different interference if their neighbours choose different repetition patterns.
+
+We examine this question in a simulation of paired device-to-device (D2D) links. Each active sender uses three copies in expectation. We compare a graph neural network (GNN) with a deep neural network (DNN) that has the same number of parameters and the same receiver information. A second comparison changes the graph while holding the fitted weights and radio channel fixed. These comparisons separate the value of learned messages from the value of knowing a receiver's circumstances.
+
+Counting collisions alone can obscure the effect of a repetition rule. We show that, at a fixed mean degree, the expected number of copies that collide before cancellation is the same for every rule we test under that budget. The probability that a peer misses every copy can still differ by more than ten percentage points.
+
+We also examine what happens when failed packets remain in a queue. A policy that delivers more packets by the end of a six-frame deadline may deliver fewer in the first frame. We measure both outcomes against all arrivals so that a lost packet cannot improve the apparent speed of service.
+
+\clearpage
+\section{Related work}
+
+\subsection{Repetition, cancellation and the intended receiver}
+
+In Liva's graph representation of IRSA, an edge joins a packet to a slot that carries one of its copies \cite{liva}. In successive interference cancellation (SIC), a receiver decodes a packet in a singleton slot and subtracts its signal from other slots. Paolini, Liva and Chiani generalised this construction to component codes \cite{paolini}. The finite-length analysis of Graell i Amat and Liva describes the sharp change in loss with load in the waterfall region of IRSA \cite{finite}. This sensitivity motivates comparisons at fixed frame sizes and offered loads.
+
+The receiver matters as much as the frame. In broadcast coded slotted ALOHA, transmitting more often can improve a device's chance of being heard while reducing what the same device can receive \cite{ivanov}. In a system with multiple base stations, receivers with different neighbourhoods can cooperate to resolve collisions \cite{jakovetic}. Here each receiver runs cancellation on its own observations. A successful decode at a nearby third device earns no delivery credit. This restriction makes the listening pattern of one particular peer decisive.
+
+\subsection{Learning an access policy}
+
+Nisioti and Thomos formulated finite-frame IRSA design as a partially observable multi-agent decision problem and used Q-learning to adapt repetition distributions \cite{nisioti}. Mishra et al. studied decentralised transmission decisions for delay-constrained devices sharing uplink resources with broadband traffic \cite{mishra}. Their settings raise two questions for direct peer communication. How much information must a sender acquire before transmitting, and which measure of service should determine its decision?
+
+Message passing provides a way to share a learned function across a variable number of neighbours \cite{gilmer}. Shen et al. studied this property in graph-based radio resource allocation \cite{shen}. In our setting the device graph exists before transmission. The packet and slot graph used for cancellation exists only after devices choose their slots. Conflating these graphs would give the policy information it could not have at decision time.
+
+In our comparison, every learned policy receives the intended peer's activity and a count of other audible active senders. A local policy can use both quantities without aggregating learned embeddings. The simulation assumes that devices obtain both quantities without using any frame slots. We also fit a threshold on the same count so that a neural policy faces a simple rule with access to that information.
+
+\subsection{Scope of the receiver model}
+
+The model treats an audible singleton as decodable and cancellation as exact. Work on IRSA with imperfect cancellation considers how physical impairments alter performance \cite{alsabbagh}. We deliberately fix the receiver across policies to isolate access decisions. The resulting estimates apply to a collision channel with synchronised slots and known replica locations after decoding. They cannot establish the throughput of a particular radio implementation.
+
+\clearpage
+\section{System model}
+
+\subsection{Paired links and offered load}
+
+An even number $N$ of devices occupy a unit square with periodic boundaries. Consecutive indices form pairs. Write $r(i)$ for the peer of device $i$. Each pair has a uniform anchor and a relative displacement with independent coordinates uniform on $[-0.06,0.06]$. For a moving pair, each velocity coordinate is uniform on $[-0.035,0.035]$ per frame. Both members move together and retain their offset.
+
+Let $d_{ij}$ be the shortest Euclidean distance on the periodic square. A layout has one common hearing radius $\rho$, drawn uniformly from $[0.24,0.57]$ in the main experiment. The link margin from $j$ to $i$ is
+\begin{equation}
+w_{ij}=\max(0,1-d_{ij}/\rho), \quad i\ne j, \qquad w_{ii}=0 .
+\end{equation}
+A receiver hears $j$ exactly when $w_{ij}>0$. The margins weight the learned messages. The receiver itself uses only the binary hearing relation. Peer separation is at most $0.06\sqrt{2}$, below the smallest tested radius. Reducing the radius therefore removes interferers while keeping every intended link in range.
+
+A snapshot frame has $M$ slots and $A=\mathrm{round}(GM)$ active senders chosen uniformly without replacement. The load $G$ counts offered originals per slot. Each active sender offers one original and draws a degree $D_i$. It takes the first $D_i$ slots of an independent uniform permutation of the frame. No sender transmits twice in a slot. An idle device can listen throughout the frame.
+
+\subsection{Recovery at a peer}
+
+Each receiver discards the slots in which it transmits. In the remaining slots it identifies any singleton, decodes that original and removes all its copies from its local observations. It repeats this operation until no singleton remains. A receiver may cancel packets addressed to other devices. Only recovery of packet $i$ at $r(i)$ contributes to the delivery count. Figure~\ref{fig:radio} illustrates the distinction.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/receiver.pdf}
+\caption{An eight-slot example. Device R sends in slot 3 and misses the second copy from S. It can still recover S by decoding I in slot 2 and cancelling I from slot 1. If R also transmitted in slot 2, it could recover neither packet.}
+\label{fig:radio}
+\end{figure}
+
+Let $Y_i$ indicate delivery at the intended peer. The frame delivery fraction is $\sum_i Y_i/A$ and throughput is $\sum_i Y_i/M$. At a fixed load the two measures differ by the factor $A/M$. An initial collision counts an observable replica that shared a slot with at least one other audible transmission before cancellation. A replica missed because the peer was transmitting counts separately.
+
+\clearpage
+\section{What a fixed repetition budget controls}
+
+\subsection{A family of distributions with the same mean}
+
+Each row of the matrix $B$ in Table~\ref{tab:bank} is a distribution on degrees 1 through 8. Sender $i$ produces six scores $z_i$ and samples its degree from the mixture
+\begin{equation}
+\alpha_i=\operatorname{softmax}(z_i/0.15),\qquad
+p_i(d)=\sum_{k=1}^{6}\alpha_{ik}B_{kd}.
+\end{equation}
+For every pre-frame state $X$, an active sender satisfies $\mathbb{E}[D_i\mid X]=\sum_k 3\alpha_{ik}=3$. The controller can change the spread of the degree distribution. It cannot ask an active node to remain silent or assign a higher expected degree to a particular device. A retry in a later frame consumes a new budget.
+
+\begin{table}[H]
+\centering
+\caption{Fixed policies and their exposure to half-duplex loss. The last two columns give the probability that the intended receiver transmits in every slot chosen by the sender, conditional on both devices being active and using the same rule.}
+\label{tab:bank}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Rule & Degree polynomial $\sum_d p(d)x^d$ & Variance & 20 slots (\%) & 50 slots (\%)\\
+\midrule
+Fixed 3 & $x^3$ & 0 & 0.088 & 0.005\\
+Mix 2/4 & $(x^2+x^4)/2$ & 1 & 0.926 & 0.143\\
+Mix 2/5 & $(2x^2+x^5)/3$ & 2 & 1.404 & 0.218\\
+Mix 1/6 & $(3x+2x^6)/5$ & 6 & 9.000 & 3.600\\
+Mix 2/7 & $(4x^2+x^7)/5$ & 4 & 2.105 & 0.327\\
+Mix 1/8 & $(5x+2x^8)/7$ & 10 & 10.714 & 4.286\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Why the collision rate can conceal differences in delivery}
+
+Fix the pre-frame state and consider an active sender $i$. Write $b_i$ for its peer's activity indicator and $C_i$ for the number of other active senders the peer can hear, excluding $i$ and the peer itself. Every active device occupies any particular slot with probability $3/M$. Degree and slot draws are independent across devices conditional on the state. Let $H_i$ count replicas that the peer can hear but that initially collide. Its expectation is
+\begin{equation}
+\mathbb{E}[H_i\mid X]=3\left(1-\frac{3b_i}{M}\right)
+\left[1-\left(1-\frac{3}{M}\right)^{C_i}\right].
+\end{equation}
+The factors follow by summing the probability of transmission, listening and at least one competing transmission over the $M$ slots. This identity fixes an expected count. It does not fix the probability of losing an entire original.
+
+For example, suppose the two active peers draw degrees $d$ and $e$. All $d$ chosen slots fall within the peer's transmit set with probability $\binom{e}{d}/\binom{M}{d}$, taking the numerator as zero for $e<d$. Averaging over the two draws gives a lower bound on the probability of failure in that frame,
+\begin{equation}
+P_{\mathrm{deaf},i}=\sum_{d=1}^8\sum_{e=1}^8 p_i(d)\,p_{r(i)}(e)
+\frac{\binom{e}{d}}{\binom{M}{d}}.
+\end{equation}
+Even perfect SIC cannot restore a copy the peer never heard. With 20 slots, Fixed 3 and Mix 1/8 have the same expected number of deaf replicas, yet the chance of losing every copy to deafness rises from 0.088\% to 10.714\%.
+
+\clearpage
+\section{Access policies}
+
+\subsection{Information available before transmission}
+
+Each device has an activity indicator $a_i$, importance class $u_i\in\{1,2,3\}$, queue length $q_i$ and oldest packet age $t_i$ in frames. With a deadline of $L$ frames, the local input is
+\begin{equation}
+x_i=\left(a_i,\frac{u_i-1}{2},\frac{q_i}{5},\frac{t_i}{L},w_{r(i),i},
+\frac{\sum_j a_j}{M},\frac{M}{50},\frac{\log(1+C_i)}{\log 61},b_i\right).
+\end{equation}
+The activity of a peer indicates that it has an original to send. Its future transmit slots are unknown. The count $C_i$ requires knowledge of the active neighbours of the receiver. We use the term local for a network that processes $x_i$ without further messages. Its inputs include information from outside the sender.
+
+A DNN with two hidden layers of 48 rectified linear units maps $x_i$ to six base scores $s_i$. The GNN applies a linear layer and a rectifier to the concatenation of $x_i$ and $s_i$ to obtain a 48-dimensional embedding. It then applies two residual message layers with separate weights \cite{gilmer,shen}. Starting from that embedding, each layer computes
+\begin{equation}
+m_i^{(\ell)}=\frac{\sum_j w_{ij}h_j^{(\ell)}}{\sum_j w_{ij}},\qquad
+h_i^{(\ell+1)}=h_i^{(\ell)}+
+\operatorname{ReLU}\!\left(W_\ell[h_i^{(\ell)},m_i^{(\ell)}]+v_\ell\right).
+\end{equation}
+The guaranteed peer link keeps the denominator positive. The messages include idle neighbours. The final scores are $z_i=s_i+W_o[h_i^{(2)},h_{r(i)}^{(2)}]+v_o$. The output correction starts at zero.
+
+\subsection{Controls for capacity and connectivity}
+
+The local branch has 3,126 parameters. The graph branch adds 10,662. The primary control, called the matched DNN, uses the same weight dimensions but substitutes $h_i$ for both the neighbour aggregate and the final peer embedding. This gives the same number of parameters, although the duplicate inputs constrain the effective transformations. A smaller control trains the local DNN alone.
+
+A shuffled GNN applies a cyclic one-node permutation to both axes of the margin matrix before aggregation. It preserves the multiset of graph degrees. The receiver features, destination indices and decoder still use the true links. We train this model separately. In a follow-up test we also apply the same permutation to the full GNN at inference, keeping its learned weights fixed.
+
+Three more controls vary the message path. The no-edge model supplies zeros to the neighbour input and retains the peer readout. The peer-only model supplies its own embedding as the neighbour input and retains the peer readout. The neighbour-only model keeps the actual aggregate and reads its own embedding twice at the output. In this last case the paired receiver can still contribute through ordinary neighbourhood aggregation.
+
+\subsection{Simple decision rules}
+
+One policy uses the best fixed distribution on a separate validation set. Another stores the best distribution for each $(N,M,G)$ combination and uses the nearest tested load. A contention rule switches between Fixed 3 and Mix 2/4. Validation tests both assignments at eight thresholds from 0.15 to 0.85 in steps of 0.10 on the normalised count. A peer-activity rule tests both assignments conditional on $b_i$.
+
+\clearpage
+\section{Optimisation and checkpoint selection}
+
+\subsection{Counterfactual regression}
+
+For each sampled layout, we choose one active sender uniformly and intervene on its degree. We evaluate all eight choices using the same slot ranking and the same decisions for other devices. For intervention $d$, the network utility is
+\begin{equation}
+V(d)=\sum_j Y_j(d)\,[1+0.25(u_j-1)+0.10t_j].
+\end{equation}
+The six targets are the entries of $BV$ after subtracting their mean. We centre the focal sender's six scores the same way and minimise mean squared error (MSE). Changing one sender can allow another receiver to cancel interference, so the target counts every intended-peer delivery affected by the intervention.
+
+For local training, each background sender draws a bank row uniformly. For residual training, background actions come from the selected local DNN. We freeze the local branch while fitting each residual branch. Each mode uses its own random stream for these training batches.
+
+\subsection{Network delivery and queue rewards}
+
+We next train against the fraction of offered originals that reach their intended peers. For layout $b$ in a batch of size $J$, let $R_b$ be that fraction and $\bar R_{-b}$ the average reward of the other layouts. Each REINFORCE update \cite{williams} minimises the sampled loss
+\begin{equation}
+\mathcal L=-\frac{1}{J}\sum_{b=1}^J(R_b-\bar R_{-b})
+\sum_{i:a_{bi}=1}\log p_{bi}(D_{bi}).
+\end{equation}
+The policy samples discrete degrees and runs the same receiver as at evaluation. Gradients pass through the log probabilities, with a probability floor of $10^{-12}$. We hold the reward difference fixed when differentiating. The reward gives each delivery equal weight.
+
+The queue versions of the full GNN, matched DNN and local DNN start from their corresponding delivery checkpoints. The score now sums over every active decision in the episode. The reward divides completed originals by all arrivals, including packets rejected at admission. The baseline averages the other episodes. An episode used in fitting contains ten arrival frames and five drain frames. The reward gives a packet completed at the deadline the same credit as one completed immediately.
+
+\begin{table}[H]
+\centering
+\caption{Optimisation settings. All stages use AdamW \cite{adamw} and clip the gradient norm at 2. The regression and delivery stages sample one operating condition per update.}
+\label{tab:train}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Setting & Regression & Frame delivery & Queue delivery\\
+\midrule
+Updates & 100 & 100 & 50\\
+Batch & 16 layouts & 16 layouts & 8 episodes\\
+Learning rate & 0.002 & 0.001 & 0.0005\\
+Weight decay & 0.0003 & 0.0001 & 0.0001\\
+Validation steps & 0, 25, 50, 75, 100 & 0, 25, 50, 75, 100 & 0, 25, 50\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Among the steps in Table~\ref{tab:train}, we retain the earliest with maximum validation delivery. Snapshot selection averages delivery over the 12 conditions. Queue selection averages the episode delivery fractions over eight fixed validation episodes for each training seed. For a residual model, step zero of regression reproduces the base scores exactly. Step zero of a subsequent stage retains whatever the preceding stage selected.
+
+\clearpage
+\section{Experimental design}
+
+\subsection{Snapshot panels}
+
+We tested $(N,M)=(20,20)$, $(60,20)$ and $(60,50)$ at loads of 0.30, 0.60, 0.80 and 1.00. Each device's importance class was uniform on $\{1,2,3\}$. For each active sender we sampled an age uniformly from 0 to 5 and a backlog uniformly from 1 to $\min(t_i+1,5)$. These synthetic states give the policy queue information without carrying failures between snapshot draws.
+
+We used six training seeds, 101, 211, 307, 401, 503 and 601. Three separate panels of 16 layouts and four scheduling draws per condition served checkpoint selection, fixed-rule selection and heuristic selection. The original test panel comprised 40 new layouts per condition. Each layout held geometry, state and active devices fixed for eight scheduling draws. The policies shared the uniform degree variates and random slot rankings on each draw.
+
+The experiment code specifies the primary contrast as the delivery-trained full GNN minus the matched DNN. After inspecting the original results, we evaluated the saved models on a further 120 layouts per condition. We kept the input distributions, selected weights and decision rules fixed. This follow-up tests sensitivity to new environments with the same six fits. The inference-time permutation and direct comparison with the delivery-trained local DNN are secondary analyses.
+
+\subsection{Moving queues}
+
+Each of 60 devices can hold five originals. A frame lasts 50 slots. Over 40 arrival frames, each device receives at most one new original per frame, independently with probability $50g/60$. The traffic parameter $g$ cycles through 0.35, 0.65 and 1.05, changing every three frames. The expected numbers of new originals per frame are 17.5, 32.5 and 52.5. The actual load seen by the model also depends on backlog.
+
+An arrival at a full queue is lost before service. Each nonempty queue offers its oldest original. A success removes that packet. After service, a packet still waiting at the end of its sixth frame expires. Five frames without arrivals drain the queues. For every episode and importance class we check that deliveries, overflows and expiries sum to arrivals.
+
+The original test comprised 24 episodes. It included only two explicit fixed bank rows alongside the adaptive policies. We therefore evaluated all six fixed rules on 64 new validation episodes, selected the row with the lowest pooled loss, and evaluated it with the trained policies on 192 separate episodes. We retained all six rows in the follow-up results. This additional comparison was motivated by the original observations.
+
+\subsection{Paired uncertainty}
+
+For snapshots we first divide deliveries by offers within each seed, condition and layout. We average the paired differences across seeds and layouts, then give each of the 12 conditions equal weight. Queue loss divides pooled drops by pooled arrivals. We also measure copies per delivery and mean delay among delivered originals. For delivery by age $t$, we divide the number of packets delivered within $t$ slots by all arrivals, including drops.
+
+We use 2,000 crossed bootstrap resamples \cite{owen}. Each resample draws six fit indices with replacement and independently draws layout indices within each condition, or episode indices for queues. We cross the sampled indices, using the same draws for both policies. A fixed rule repeats the same result across fits, so only the environment draws contribute to its uncertainty. Queue ratios are recomputed from the resampled counts. We report pointwise 2.5th and 97.5th percentiles. The intervals condition on the chosen validation panels and do not adjust for multiple comparisons.
+
+\clearpage
+\section{Delivery in isolated frames}
+
+\subsection{The matched comparison}
+
+Across the original 480 layouts, the full GNN delivered 93.093\% of offered originals when we weighted the 12 conditions equally. The matched DNN delivered 92.972\%. The difference was $+0.121$ percentage points (pp), with a 95\% interval of $[-0.080,0.329]$. The six seed-specific differences ranged from $-0.140$ to $+0.386$ pp. The GNN used 2.9994 copies per offer and the matched DNN used 2.9986.
+
+The new layouts gave a similar difference. The full GNN delivered 92.152\% and the matched DNN 92.051\%, a difference of $+0.101$ pp $[-0.009,0.206]$. The intervals in both panels allow a small advantage for either policy. The analysis specified no equivalence margin.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.91\linewidth]{figures/paired.pdf}
+\caption{Paired delivery differences on two disjoint sets of layouts, using the same six fitted seeds. Points to the right of zero favour the full GNN. Bars are pointwise 95\% bootstrap intervals. The shuffled GNN was fitted separately.}
+\label{fig:pairs}
+\end{figure}
+
+\subsection{How the comparator changes the result}
+
+The smaller delivery-trained local DNN achieved 93.121\% on the original layouts and 92.179\% on the follow-up layouts. It led the full GNN by 0.028 and 0.027 pp, respectively. Both differences were small compared with their uncertainty (Figure~\ref{fig:pairs}).
+
+Validation selected Mix 2/4 as the global fixed rule. The GNN led it by $0.074$ pp $[-0.147,0.298]$ on the original panel. The contention heuristic selected Fixed 3 below 14 audible competitors and Mix 2/4 at or above 14. This threshold follows from the fitted cutoff $\log(1+C_i)/\log(61)\geq0.65$. The rule delivered 93.436\% on the original panel, ahead of the GNN by 0.343 pp $[0.112,0.552]$. On new layouts the advantage narrowed to 0.144 pp $[-0.021,0.315]$. The load lookup reached 92.472\% on the new panel and led the GNN by 0.320 pp $[0.136,0.513]$.
+
+The published distribution $0.50x^2+0.28x^3+0.22x^8$ \cite{liva} delivered 91.810\% in the original experiment. Its mean of 3.6 copies places it outside the matched budget. The comparison with this distribution cannot isolate a benefit from graph information.
+
+\clearpage
+\section{What the graph changed}
+
+\subsection{Checkpoint selection and message ablations}
+
+For every seed the regression-trained graph retained the step-zero checkpoint. Its full parameter tensors matched those stored with the base DNN. The zero correction therefore gave identical decisions and delivery. After direct delivery training, all six GNNs selected later checkpoints, at steps 50, 100, 25, 100, 50 and 75 in seed order. Their average gain over the regression model was $+0.110$ pp $[-0.089,0.297]$ on the original layouts.
+
+The original delivery differences against the no-edge, peer-only and neighbour-only controls were $+0.078$, $+0.021$ and $+0.048$ pp. Each interval included zero. The shuffled GNN achieved 93.098\%, a difference of $-0.005$ pp $[-0.133,0.131]$. Separate fits can learn to compensate for the permutation. We therefore changed only the message edges at inference on the fresh layouts.
+
+With the same weights and random draws, the permutation altered 1,475 of 1,399,680 active degree decisions (0.105\%). It changed the delivery status of 264 offered originals (0.019\%). The true graph delivered 1,271,592 originals and the permuted graph 1,271,648. The equally weighted difference was $-0.0037$ pp $[-0.0104,0.0009]$. This small response concerns the neighbour aggregate. The explicit peer embedding and the true contention count remained available.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/conditions.pdf}
+\caption{Full GNN minus matched DNN in each original condition. Each point uses six training seeds and 40 shared layouts. All 12 intervals include zero.}
+\label{fig:conditions}
+\end{figure}
+
+\subsection{Load and topology shifts}
+
+The largest original point estimate in Figure~\ref{fig:conditions} was $+0.388$ pp with 60 devices, 20 slots and load 1. Its interval extended from $-0.586$ to $+1.451$ pp. Table~\ref{tab:shifts} uses 40 new layouts per condition and eight draws per layout.
+
+\begin{table}[H]
+\centering
+\caption{Delivery difference in the shifted panels, full GNN minus matched DNN. The radius tests use the three original device and slot pairs at loads 0.6 and 1.0.}
+\label{tab:shifts}
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Shift & Settings & Gain (pp) & 95\% interval (pp)\\
+\midrule
+Population and frame & $(40,30),(80,40)$ at $G=0.5,1.0$ & $-0.003$ & $[-0.279,0.269]$\\
+Higher load & $(60,50),(80,40)$ at $G=1.1$ & $+0.151$ & $[-1.816,1.894]$\\
+Smaller radius & $\rho\in[0.18,0.24]$ & $-0.027$ & $[-0.514,0.478]$\\
+Larger radius & $\rho\in[0.57,0.63]$ & $+0.166$ & $[-1.362,1.662]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section{Delivery under a deadline}
+
+\subsection{Training on complete episodes}
+
+The original 24 episodes contained 31,361 arrivals. The queue-trained GNN lost 10.838\% and the queue-trained matched DNN lost 10.513\%. Their loss difference was $+0.325$ pp $[-1.491,2.423]$. On the 192 new episodes the difference was $+0.163$ pp $[-1.666,2.094]$. Both experiments leave substantial uncertainty about the relative loss of the two policies.
+
+On the new episodes, training the full graph on queues reduced its loss from 9.470\% to 9.060\%, a paired difference of $-0.410$ pp $[-0.961,-0.077]$. The matched DNN still had a slightly lower loss than the queue GNN. The lower loss relative to the snapshot GNN may reflect the extra updates, the change in objective or both.
+
+\subsection{Selecting a fixed policy for queues}
+
+The six fixed rules faced 84,076 arrivals on the separate queue validation panel. Mix 1/8 had the lowest pooled loss at 2.693\%, followed by Mix 1/6 at 3.591\%. Mix 1/8 sends a single copy with probability $5/7$ and eight copies with probability $2/7$. On the original isolated frames it delivered just 81.208\% of offered originals. Its performance changed markedly when an unsuccessful original could return in another frame.
+
+\begin{table}[H]
+\centering
+\caption{Follow-up results for 192 moving-network episodes. Each fit saw the same 252,795 arrivals. Early delivery uses all arrivals as the denominator. Loss includes overflow and expiry by 300 slots. Delay and copy cost use delivered originals as the denominator.}
+\label{tab:queue}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Policy & By 50 slots (\%) & Loss (\%) & Expiry (\%) & Delay (slots) & Copies\\
+\midrule
+Fixed 3 & 72.37 & 11.405 & 11.040 & 76.49 & 4.143\\
+Mix 2/4 & 73.33 & 9.599 & 9.279 & 75.74 & 4.014\\
+Mix 2/5 & 73.16 & 8.159 & 7.890 & 76.31 & 3.933\\
+Mix 1/6 & 58.76 & 2.784 & 2.659 & 89.85 & 3.884\\
+Mix 2/7 & 72.71 & 6.120 & 5.905 & 76.95 & 3.828\\
+Mix 1/8 & 50.53 & 2.186 & 2.072 & 101.01 & 4.035\\
+Load lookup & 73.88 & 8.300 & 8.028 & 75.76 & 3.932\\
+\midrule
+Queue GNN & 73.31 & 9.060 & 8.764 & 75.76 & 3.984\\
+Queue matched DNN & 72.56 & 8.897 & 8.604 & 76.40 & 3.987\\
+Queue local DNN & 73.56 & 8.987 & 8.693 & 75.57 & 3.976\\
+Snapshot GNN & 73.31 & 9.470 & 9.161 & 75.69 & 4.008\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:queue}, the queue GNN lost 6.874 pp more than Mix 1/8 $[4.649,9.307]$. Expiry accounted for 6.693 points of that gap and overflow for 0.181. The mean delay of delivered originals was 25.25 slots shorter under the queue GNN $[23.12,27.40]$. The queue GNN used 0.052 fewer copies per delivery on average, with an interval for the saving of $[-0.136,0.209]$.
+
+The delay comparison alone is difficult to interpret. When a policy drops a slow packet, that packet leaves its delay calculation. We therefore retain every arrival in the denominator and ask how many had reached their intended peers by each frame boundary.
+
+\clearpage
+\section{When the ranking reverses}
+
+Let $F(t)$ denote the fraction of all arrivals delivered by age $t$, with a dropped packet contributing zero at every age. The receiver records delivery at frame completion, giving six observable ages. In particular, $F(300)$ equals one minus queue loss. These measurements all use the same six-frame service policy. Shortening the actual deadline would change the subsequent queue states.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/queues.pdf}
+\caption{Delivery by packet age on the 192 follow-up episodes. Panel (a) includes the fixed rule selected for snapshots (Mix 2/4) and the rule selected for queues (Mix 1/8). Panel (b) gives paired differences with pointwise 95\% intervals. Lines join observed frame boundaries.}
+\label{fig:age}
+\end{figure}
+
+At 50 slots the queue GNN had delivered 73.31\% of arrivals, compared with 50.53\% for Mix 1/8. Its lead was 22.78 pp $[20.28,25.15]$. At 100 slots the lead had fallen to 7.74 pp $[5.22,10.12]$. At 150 slots the difference was $-0.49$ pp $[-3.00,1.92]$. By 200 slots the fixed rule led by 4.74 pp $[2.36,7.32]$, and at the deadline it had delivered 97.81\% against the queue GNN's 90.94\% (Figure~\ref{fig:age}).
+
+The early lead over Mix 1/8 does not identify a graph advantage. Fixed 3 delivered 72.37\% by 50 slots and Mix 2/4 delivered 73.33\%. The load lookup reached 73.88\%. For an application that values early delivery, the relevant comparison includes these much simpler alternatives.
+
+\subsection{Interpretation}
+
+A single copy can be lost whenever a peer transmits in the same slot. Table~\ref{tab:bank} quantifies how often that alone can rule out recovery. At the next attempt the device draws a new degree and new slots. A policy that fails frequently at first can recover many of those packets later. Success also removes work from the queue, changing which devices contend in subsequent frames.
+
+The difference in the original snapshot averages for Fixed 3 and Mix 1/8 was 11.81 pp. Yet their pooled initial collision fractions among listenable replicas were 61.17\% and 61.21\%. Equation (3) explains why a large gap in delivery can coexist with such similar collision fractions. The queue experiment measures the combined effect of repeated attempts, changing contention and cancellation. It does not identify their separate contributions.
+
+\clearpage
+\section{Discussion}
+
+\subsection{What information would justify exchanging messages?}
+
+The full policy has two routes to information about its receiver. The local network already knows whether the receiver will transmit and how many competitors it hears. The graph branch can distinguish neighbourhoods with the same count by aggregating information about the devices in them. On the tested layouts, corrupting that second route rarely changed the sampled degree.
+
+Several explanations fit this observation. The count may capture much of the useful variation. The two rounds of averaging may discard the differences that matter for decoding. A shared network reward may also provide too little information about each sender's contribution. The cyclic shift moves one member of each pair to its partner's position in the message graph. Some neighbours can therefore remain the same. The model also retains the true peer embedding at the output. The small response to this intervention does not establish that senders could dispense with receiver information.
+
+A more direct test would independently withhold the contention count and the peer activity flag, then repeat training with and without messages on the same batches. Measuring the number of control bits and the age of each observation would let a designer weigh any improvement against the cost of collecting it.
+
+\subsection{Limits of the evidence}
+
+The simulator gives every device exact pre-frame information, keeps paired devices within range and assumes perfect cancellation. With independent mobility or weak desired links, the radio graph would also predict link failure. The radius experiments in Table~\ref{tab:shifts} do not test this mechanism. The population experiments change frame size at the same time as network size, so they cannot isolate a scaling effect.
+
+Six training seeds leave uncertainty about how often a fresh fit will exploit its neighbours. The larger follow-up changes the sampled environments but reuses those fits. All models share the same restricted family of six repetition distributions. A policy that could change the mean, defer transmission or choose particular slots would face a different optimisation problem. Replica counts omit reception, computation and control traffic, so they cannot measure energy consumption.
+
+\section{Conclusion}
+
+When the sender knew the intended receiver's activity and contention, adding graph messages yielded an estimated 0.121 percentage points of delivery on the original panel and 0.101 points on fresh layouts. Neither comparison resolved a positive advantage. For queued traffic, the choice of service target had a larger practical consequence. Mix 1/8 delivered about half of all arrivals within one frame and nearly 98\% by the sixth. A comparison based on eventual delivery alone would miss the early cost of that rule.
+
+\subsection*{Data and code availability}
+
+The accompanying replication archive contains the simulator, trained checkpoints, random stream identifiers and counts for both evaluations. The scripts reproduce the paired estimates and figures. All layouts and traffic are synthetic.
+
+\subsection*{Acknowledgements and author disclosure}
+
+This study extends the author's MSc project at the University of Essex, supervised by Nikolaos Thomos \cite{mittal}. OpenAI's ChatGPT (Codex) drafted and edited the manuscript, wrote the follow-up analysis code, checked numerical results and prepared the figures.
+
+\clearpage
+\begin{thebibliography}{14}
+\raggedright
+\small
+\setlength{\itemsep}{5pt}
+\bibitem{liva} G. Liva. Graph-based analysis and optimization of contention resolution diversity slotted ALOHA. \textit{IEEE Transactions on Communications}, 59(2), 477-487, 2011. \href{https://doi.org/10.1109/TCOMM.2010.120710.100054}{doi:10.1109/TCOMM.2010.120710.100054}.
+
+\bibitem{paolini} E. Paolini, G. Liva and M. Chiani. Coded slotted ALOHA: A graph-based method for uncoordinated multiple access. \textit{IEEE Transactions on Information Theory}, 61(12), 6815-6832, 2015. \href{https://doi.org/10.1109/TIT.2015.2492579}{doi:10.1109/TIT.2015.2492579}.
+
+\bibitem{finite} A. Graell i Amat and G. Liva. Finite-length analysis of irregular repetition slotted ALOHA in the waterfall region. \textit{IEEE Communications Letters}, 22(5), 886-889, 2018. \href{https://doi.org/10.1109/LCOMM.2018.2812845}{doi:10.1109/LCOMM.2018.2812845}.
+
+\bibitem{ivanov} M. Ivanov, F. Brännström, A. Graell i Amat and P. Popovski. Broadcast coded slotted ALOHA: A finite frame length analysis. \textit{IEEE Transactions on Communications}, 65(2), 651-662, 2017. \href{https://doi.org/10.1109/TCOMM.2016.2625253}{doi:10.1109/TCOMM.2016.2625253}.
+
+\bibitem{jakovetic} D. Jakovetić, D. Bajović, D. Vukobratović and V. Crnojević. Cooperative slotted Aloha for multi-base station systems. \textit{IEEE Transactions on Communications}, 63(4), 1443-1456, 2015. \href{https://doi.org/10.1109/TCOMM.2015.2403855}{doi:10.1109/TCOMM.2015.2403855}.
+
+\bibitem{nisioti} E. Nisioti and N. Thomos. Fast Q-learning for improved finite length performance of irregular repetition slotted ALOHA. \textit{IEEE Transactions on Cognitive Communications and Networking}, 6(2), 844-857, 2020. \href{https://doi.org/10.1109/TCCN.2019.2957224}{doi:10.1109/TCCN.2019.2957224}.
+
+\bibitem{mishra} A. Mishra, Č. Stefanović, P. Popovski and I. Leyva-Mayorga. Reinforcement learning-based policy optimization for heterogeneous radio access. \textit{IEEE Wireless Communications Letters}, 15, 1050-1054, 2026. \href{https://doi.org/10.1109/LWC.2025.3642168}{doi:10.1109/LWC.2025.3642168}.
+
+\bibitem{gilmer} J. Gilmer, S. S. Schoenholz, P. F. Riley, O. Vinyals and G. E. Dahl. Neural message passing for quantum chemistry. In \textit{Proceedings of the 34th International Conference on Machine Learning}, PMLR 70, 1263-1272, 2017. \href{https://proceedings.mlr.press/v70/gilmer17a.html}{PMLR 70, gilmer17a}.
+
+\bibitem{shen} Y. Shen, Y. Shi, J. Zhang and K. B. Letaief. Graph neural networks for scalable radio resource management: Architecture design and theoretical analysis. \textit{IEEE Journal on Selected Areas in Communications}, 39(1), 101-115, 2021. \href{https://doi.org/10.1109/JSAC.2020.3036965}{doi:10.1109/JSAC.2020.3036965}.
+
+\bibitem{alsabbagh} S. Alsabbagh, C. Adjih, A. Adouane and N. Aitsaadi. Optimization of irregular repetition slotted ALOHA with imperfect SIC in 5G CIoT. In \textit{IEEE International Conference on Communications}, 5234-5240, 2025. \href{https://doi.org/10.1109/ICC52391.2025.11161616}{doi:10.1109/ICC52391.2025.11161616}.
+
+\bibitem{williams} R. J. Williams. Simple statistical gradient-following algorithms for connectionist reinforcement learning. \textit{Machine Learning}, 8, 229-256, 1992. \href{https://doi.org/10.1007/BF00992696}{doi:10.1007/BF00992696}.
+
+\bibitem{adamw} I. Loshchilov and F. Hutter. Decoupled weight decay regularization. In \textit{International Conference on Learning Representations}, 2019. \href{https://arxiv.org/abs/1711.05101}{arXiv:1711.05101}.
+
+\bibitem{owen} A. B. Owen. The pigeonhole bootstrap. \textit{The Annals of Applied Statistics}, 1(2), 386-411, 2007. \href{https://doi.org/10.1214/07-AOAS122}{doi:10.1214/07-AOAS122}.
+
+\bibitem{mittal} M. J. Mittal. \textit{Random MAC Optimization for Device-to-Device (D2D) Communication}. MSc dissertation in Artificial Intelligence, University of Essex, Colchester, United Kingdom, 2024.
+\end{thebibliography}
+\end{document}

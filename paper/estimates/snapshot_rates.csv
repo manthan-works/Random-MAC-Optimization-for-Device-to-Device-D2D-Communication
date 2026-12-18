@@ -1,0 +1,34 @@
+panel,policy,delivery_pct
+original,Best fixed (validation),93.01857638888893
+original,Capacity-matched DNN,92.97198350694444
+original,Contention heuristic,93.43576388888884
+original,DNN,92.98238208912038
+original,Delivery DNN,93.12077907986115
+original,Delivery DNN + GNN,93.09264684606484
+original,FDMA,32.8605251736111
+original,Fixed 3,93.01560329861111
+original,Load-adaptive fixed,93.3050347222222
+original,Mix 1/6,85.13461371527771
+original,Mix 1/8,81.20792100694439
+original,Mix 2/4,93.01857638888893
+original,Mix 2/5,92.59312065972239
+original,Mix 2/7,92.02727864583348
+original,Neighbour-only GNN,93.04480613425929
+original,No-edge GNN,93.01454354745375
+original,Oracle bank (upper bound),95.13546006944445
+original,Original DNN + GNN,92.98238208912038
+original,Peer-activity heuristic,92.98457031250005
+original,Peer-only GNN,93.07160373263893
+original,Published IRSA,91.8098524305556
+original,Shuffled-edge GNN,93.09791304976854
+original,Slotted ALOHA,72.47467447916667
+original,Slotted CSMA/CA,81.26768663194433
+original,TDMA,72.26048177083331
+follow-up,Capacity-matched DNN,92.05113088348786
+follow-up,Contention heuristic,92.29571035879643
+follow-up,Delivery DNN,92.1785180362655
+follow-up,Delivery DNN + GNN,92.15178433641978
+follow-up,Full GNN with message edges permuted at test,92.15546392746916
+follow-up,Load-adaptive fixed,92.47217158564828
+follow-up,Mix 2/4,92.20431134259267
+follow-up,Shuffled-edge GNN,92.17817925347245
